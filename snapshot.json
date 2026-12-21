@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-21T23:31:45.454824Z",
+  "generated_at_utc": "2026-12-21T23:46:43.492661Z",
   "mode_label": "LIVE",
-  "headline_return_pct": "0.01",
+  "headline_return_pct": "0.02",
   "combined_curve": [
     {
       "date_utc": "2026-12-21T13:37:00Z",
@@ -453,6 +453,21 @@
       "date_utc": "2026-12-21T23:28:28Z",
       "index_value": "100.01",
       "drawdown_pct": "-1.21"
+    },
+    {
+      "date_utc": "2026-12-21T23:33:29Z",
+      "index_value": "100.00",
+      "drawdown_pct": "-1.22"
+    },
+    {
+      "date_utc": "2026-12-21T23:38:28Z",
+      "index_value": "100.01",
+      "drawdown_pct": "-1.21"
+    },
+    {
+      "date_utc": "2026-12-21T23:43:28Z",
+      "index_value": "100.02",
+      "drawdown_pct": "-1.20"
     }
   ],
   "sleeves": [
@@ -462,7 +477,7 @@
       "cumulative_return_pct": "0",
       "current_drawdown_pct": "-1.81",
       "max_drawdown_pct": "-1.81",
-      "weight_pct": "65.33",
+      "weight_pct": "65.32",
       "curve": [
         {
           "date_utc": "2026-12-21T13:37:00Z",
@@ -911,6 +926,21 @@
         },
         {
           "date_utc": "2026-12-21T23:28:28Z",
+          "index_value": "100",
+          "drawdown_pct": "-1.81"
+        },
+        {
+          "date_utc": "2026-12-21T23:33:29Z",
+          "index_value": "100",
+          "drawdown_pct": "-1.81"
+        },
+        {
+          "date_utc": "2026-12-21T23:38:28Z",
+          "index_value": "100",
+          "drawdown_pct": "-1.81"
+        },
+        {
+          "date_utc": "2026-12-21T23:43:28Z",
           "index_value": "100",
           "drawdown_pct": "-1.81"
         }
@@ -922,7 +952,7 @@
       "cumulative_return_pct": "0",
       "current_drawdown_pct": "0",
       "max_drawdown_pct": "0",
-      "weight_pct": "25.87",
+      "weight_pct": "25.86",
       "curve": [
         {
           "date_utc": "2026-12-21T13:37:00Z",
@@ -1373,14 +1403,29 @@
           "date_utc": "2026-12-21T23:28:28Z",
           "index_value": "100",
           "drawdown_pct": "0"
+        },
+        {
+          "date_utc": "2026-12-21T23:33:29Z",
+          "index_value": "100",
+          "drawdown_pct": "0"
+        },
+        {
+          "date_utc": "2026-12-21T23:38:28Z",
+          "index_value": "100",
+          "drawdown_pct": "0"
+        },
+        {
+          "date_utc": "2026-12-21T23:43:28Z",
+          "index_value": "100",
+          "drawdown_pct": "0"
         }
       ]
     },
     {
       "sleeve": "binance_spot_hold",
       "label_ko": "Binance 현물 장기",
-      "cumulative_return_pct": "0.11",
-      "current_drawdown_pct": "-0.51",
+      "cumulative_return_pct": "0.19",
+      "current_drawdown_pct": "-0.43",
       "max_drawdown_pct": "-1.56",
       "weight_pct": "8.81",
       "curve": [
@@ -1833,6 +1878,21 @@
           "date_utc": "2026-12-21T23:28:28Z",
           "index_value": "100.11",
           "drawdown_pct": "-0.51"
+        },
+        {
+          "date_utc": "2026-12-21T23:33:29Z",
+          "index_value": "99.98",
+          "drawdown_pct": "-0.64"
+        },
+        {
+          "date_utc": "2026-12-21T23:38:28Z",
+          "index_value": "100.15",
+          "drawdown_pct": "-0.47"
+        },
+        {
+          "date_utc": "2026-12-21T23:43:28Z",
+          "index_value": "100.19",
+          "drawdown_pct": "-0.43"
         }
       ]
     }
@@ -1841,12 +1901,12 @@
     {
       "category": "kis_allocation",
       "label_ko": "KIS 자산배분",
-      "weight_pct": "65.33"
+      "weight_pct": "65.32"
     },
     {
       "category": "binance_futures",
       "label_ko": "Binance 선물",
-      "weight_pct": "25.87"
+      "weight_pct": "25.86"
     },
     {
       "category": "binance_spot_hold",
@@ -1868,11 +1928,11 @@
     {
       "category": "crypto_spot",
       "label_ko": "크립토 현물",
-      "weight_pct": "8.79"
+      "weight_pct": "8.80"
     }
   ],
   "risk_metrics": {
-    "portfolio_drawdown_pct": "-1.21",
+    "portfolio_drawdown_pct": "-1.20",
     "max_drawdown_pct": "-1.29",
     "decision_hit_rate_pct": null,
     "evaluated_decisions": 0,
