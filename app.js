@@ -33,7 +33,29 @@
 
   function fmtDate(iso) {
     if (!iso) return "--";
-    return String(iso).replace("T", " ").slice(0, 16) + " UTC";
+    const dt = new Date(iso);
+    if (Number.isNaN(dt.getTime())) {
+      return String(iso).replace("T", " ").slice(0, 16) + " UTC";
+    }
+    const kst = new Date(dt.getTime() + 9 * 3600 * 1000);
+    return kst.toISOString().replace("T", " ").slice(0, 16) + " KST";
+  }
+
+  function modeLabelKo(raw) {
+    switch (String(raw || "").toUpperCase()) {
+      case "LIVE": return "실전 운용 (LIVE)";
+      case "OBSERVE": return "관찰 전용 (OBSERVE)";
+      default: return "모의 운용 (PAPER)";
+    }
+  }
+
+  function statusLabelKo(raw) {
+    switch (String(raw || "").toLowerCase()) {
+      case "accepted": return "채택";
+      case "hold": return "관망";
+      case "rejected": return "거절";
+      default: return "메모";
+    }
   }
 
   async function loadSnapshot() {
@@ -60,7 +82,7 @@
   }
 
   function renderHero(data) {
-    document.getElementById("mode-badge").textContent = `MODE: ${data.mode_label || "PAPER"}`;
+    document.getElementById("mode-badge").textContent = modeLabelKo(data.mode_label);
     document.getElementById("updated-at").textContent = fmtDate(data.generated_at_utc);
 
     const ret = num(data.headline_return_pct);
@@ -313,11 +335,11 @@
       <article class="journal-item">
         <div class="journal-meta">
           <div class="journal-badges">
-            <span class="badge badge-${esc(e.status)}">${esc(e.status)}</span>
+            <span class="badge badge-${esc(e.status)}">${esc(statusLabelKo(e.status))}</span>
             <strong style="color:#e2e8f0;">${esc(e.role_label_ko)}</strong>
             <span>· ${esc(SERIES_META[e.sleeve]?.label || e.sleeve)}</span>
           </div>
-          <span class="tabular">${esc(e.date_utc)}</span>
+          <span class="tabular">${esc(fmtDate(e.date_utc))}</span>
         </div>
         <p class="journal-text">${esc(e.summary)}</p>
       </article>
