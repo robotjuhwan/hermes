@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-21T14:57:05.044456Z",
+  "generated_at_utc": "2026-12-21T15:16:14.752004Z",
   "mode_label": "PAPER",
-  "headline_return_pct": "-0.01",
+  "headline_return_pct": "1.23",
   "combined_curve": [
     {
       "date_utc": "2026-12-21T13:37:00Z",
@@ -36,8 +36,8 @@
     },
     {
       "date_utc": "2026-12-21T14:42:04Z",
-      "index_value": "99.96",
-      "drawdown_pct": "-0.08"
+      "index_value": "99.97",
+      "drawdown_pct": "-0.07"
     },
     {
       "date_utc": "2026-12-21T14:47:04Z",
@@ -53,16 +53,26 @@
       "date_utc": "2026-12-21T14:57:04Z",
       "index_value": "99.99",
       "drawdown_pct": "-0.05"
+    },
+    {
+      "date_utc": "2026-12-21T15:02:04Z",
+      "index_value": "100.03",
+      "drawdown_pct": "-0.01"
+    },
+    {
+      "date_utc": "2026-12-21T15:16:14Z",
+      "index_value": "101.23",
+      "drawdown_pct": "0"
     }
   ],
   "sleeves": [
     {
       "sleeve": "kis_allocation",
       "label_ko": "KIS 자산배분",
-      "cumulative_return_pct": "0",
+      "cumulative_return_pct": "1.84",
       "current_drawdown_pct": "0",
       "max_drawdown_pct": "0",
-      "weight_pct": "65.34",
+      "weight_pct": "65.73",
       "curve": [
         {
           "date_utc": "2026-12-21T13:37:00Z",
@@ -112,6 +122,16 @@
         {
           "date_utc": "2026-12-21T14:57:04Z",
           "index_value": "100",
+          "drawdown_pct": "0"
+        },
+        {
+          "date_utc": "2026-12-21T15:02:04Z",
+          "index_value": "100",
+          "drawdown_pct": "0"
+        },
+        {
+          "date_utc": "2026-12-21T15:16:14Z",
+          "index_value": "101.84",
           "drawdown_pct": "0"
         }
       ]
@@ -122,7 +142,7 @@
       "cumulative_return_pct": "0",
       "current_drawdown_pct": "0",
       "max_drawdown_pct": "0",
-      "weight_pct": "25.87",
+      "weight_pct": "25.56",
       "curve": [
         {
           "date_utc": "2026-12-21T13:37:00Z",
@@ -173,16 +193,26 @@
           "date_utc": "2026-12-21T14:57:04Z",
           "index_value": "100",
           "drawdown_pct": "0"
+        },
+        {
+          "date_utc": "2026-12-21T15:02:04Z",
+          "index_value": "100",
+          "drawdown_pct": "0"
+        },
+        {
+          "date_utc": "2026-12-21T15:16:14Z",
+          "index_value": "100",
+          "drawdown_pct": "0"
         }
       ]
     },
     {
       "sleeve": "binance_spot_hold",
       "label_ko": "Binance 현물 장기",
-      "cumulative_return_pct": "-0.16",
-      "current_drawdown_pct": "-0.66",
+      "cumulative_return_pct": "0.25",
+      "current_drawdown_pct": "-0.25",
       "max_drawdown_pct": "-0.94",
-      "weight_pct": "8.78",
+      "weight_pct": "8.71",
       "curve": [
         {
           "date_utc": "2026-12-21T13:37:00Z",
@@ -233,6 +263,16 @@
           "date_utc": "2026-12-21T14:57:04Z",
           "index_value": "99.84",
           "drawdown_pct": "-0.66"
+        },
+        {
+          "date_utc": "2026-12-21T15:02:04Z",
+          "index_value": "100.39",
+          "drawdown_pct": "-0.11"
+        },
+        {
+          "date_utc": "2026-12-21T15:16:14Z",
+          "index_value": "100.25",
+          "drawdown_pct": "-0.25"
         }
       ]
     }
@@ -241,38 +281,38 @@
     {
       "category": "kis_allocation",
       "label_ko": "KIS 자산배분",
-      "weight_pct": "65.34"
+      "weight_pct": "65.73"
     },
     {
       "category": "binance_futures",
       "label_ko": "Binance 선물",
-      "weight_pct": "25.87"
+      "weight_pct": "25.56"
     },
     {
       "category": "binance_spot_hold",
       "label_ko": "Binance 현물 장기",
-      "weight_pct": "8.78"
+      "weight_pct": "8.71"
     }
   ],
   "asset_class_allocation": [
     {
       "category": "equity",
       "label_ko": "개별주식",
-      "weight_pct": "59.77"
+      "weight_pct": "59.04"
     },
     {
       "category": "cash",
       "label_ko": "현금",
-      "weight_pct": "31.46"
+      "weight_pct": "32.26"
     },
     {
       "category": "crypto_spot",
       "label_ko": "크립토 현물",
-      "weight_pct": "8.77"
+      "weight_pct": "8.70"
     }
   ],
   "risk_metrics": {
-    "portfolio_drawdown_pct": "-0.05",
+    "portfolio_drawdown_pct": "0",
     "max_drawdown_pct": "-0.08",
     "decision_hit_rate_pct": null,
     "evaluated_decisions": 0,
