@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-21T22:46:45.521370Z",
+  "generated_at_utc": "2026-12-21T23:01:45.494369Z",
   "mode_label": "LIVE",
-  "headline_return_pct": "0.04",
+  "headline_return_pct": "0.03",
   "combined_curve": [
     {
       "date_utc": "2026-12-21T13:37:00Z",
@@ -408,6 +408,21 @@
       "date_utc": "2026-12-21T22:43:28Z",
       "index_value": "100.04",
       "drawdown_pct": "-1.18"
+    },
+    {
+      "date_utc": "2026-12-21T22:48:28Z",
+      "index_value": "100.04",
+      "drawdown_pct": "-1.18"
+    },
+    {
+      "date_utc": "2026-12-21T22:53:28Z",
+      "index_value": "100.04",
+      "drawdown_pct": "-1.18"
+    },
+    {
+      "date_utc": "2026-12-21T22:58:28Z",
+      "index_value": "100.03",
+      "drawdown_pct": "-1.19"
     }
   ],
   "sleeves": [
@@ -821,6 +836,21 @@
         },
         {
           "date_utc": "2026-12-21T22:43:28Z",
+          "index_value": "100",
+          "drawdown_pct": "-1.81"
+        },
+        {
+          "date_utc": "2026-12-21T22:48:28Z",
+          "index_value": "100",
+          "drawdown_pct": "-1.81"
+        },
+        {
+          "date_utc": "2026-12-21T22:53:28Z",
+          "index_value": "100",
+          "drawdown_pct": "-1.81"
+        },
+        {
+          "date_utc": "2026-12-21T22:58:28Z",
           "index_value": "100",
           "drawdown_pct": "-1.81"
         }
@@ -1238,14 +1268,29 @@
           "date_utc": "2026-12-21T22:43:28Z",
           "index_value": "100",
           "drawdown_pct": "0"
+        },
+        {
+          "date_utc": "2026-12-21T22:48:28Z",
+          "index_value": "100",
+          "drawdown_pct": "0"
+        },
+        {
+          "date_utc": "2026-12-21T22:53:28Z",
+          "index_value": "100",
+          "drawdown_pct": "0"
+        },
+        {
+          "date_utc": "2026-12-21T22:58:28Z",
+          "index_value": "100",
+          "drawdown_pct": "0"
         }
       ]
     },
     {
       "sleeve": "binance_spot_hold",
       "label_ko": "Binance 현물 장기",
-      "cumulative_return_pct": "0.44",
-      "current_drawdown_pct": "-0.18",
+      "cumulative_return_pct": "0.38",
+      "current_drawdown_pct": "-0.24",
       "max_drawdown_pct": "-1.56",
       "weight_pct": "8.83",
       "curve": [
@@ -1653,6 +1698,21 @@
           "date_utc": "2026-12-21T22:43:28Z",
           "index_value": "100.44",
           "drawdown_pct": "-0.18"
+        },
+        {
+          "date_utc": "2026-12-21T22:48:28Z",
+          "index_value": "100.49",
+          "drawdown_pct": "-0.13"
+        },
+        {
+          "date_utc": "2026-12-21T22:53:28Z",
+          "index_value": "100.45",
+          "drawdown_pct": "-0.17"
+        },
+        {
+          "date_utc": "2026-12-21T22:58:28Z",
+          "index_value": "100.38",
+          "drawdown_pct": "-0.24"
         }
       ]
     }
@@ -1692,7 +1752,7 @@
     }
   ],
   "risk_metrics": {
-    "portfolio_drawdown_pct": "-1.18",
+    "portfolio_drawdown_pct": "-1.19",
     "max_drawdown_pct": "-1.29",
     "decision_hit_rate_pct": null,
     "evaluated_decisions": 0,
