@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-21T18:20:47.130533Z",
+  "generated_at_utc": "2026-12-21T18:35:47.090912Z",
   "mode_label": "PAPER",
   "headline_return_pct": "-0.02",
   "combined_curve": [
@@ -206,6 +206,21 @@
     },
     {
       "date_utc": "2026-12-21T18:04:32Z",
+      "index_value": "99.98",
+      "drawdown_pct": "-1.23"
+    },
+    {
+      "date_utc": "2026-12-21T18:20:50Z",
+      "index_value": "99.98",
+      "drawdown_pct": "-1.23"
+    },
+    {
+      "date_utc": "2026-12-21T18:25:50Z",
+      "index_value": "100.00",
+      "drawdown_pct": "-1.22"
+    },
+    {
+      "date_utc": "2026-12-21T18:30:50Z",
       "index_value": "99.98",
       "drawdown_pct": "-1.23"
     }
@@ -423,6 +438,21 @@
           "date_utc": "2026-12-21T18:04:32Z",
           "index_value": "100",
           "drawdown_pct": "-1.81"
+        },
+        {
+          "date_utc": "2026-12-21T18:20:50Z",
+          "index_value": "100",
+          "drawdown_pct": "-1.81"
+        },
+        {
+          "date_utc": "2026-12-21T18:25:50Z",
+          "index_value": "100",
+          "drawdown_pct": "-1.81"
+        },
+        {
+          "date_utc": "2026-12-21T18:30:50Z",
+          "index_value": "100",
+          "drawdown_pct": "-1.81"
         }
       ]
     },
@@ -638,14 +668,29 @@
           "date_utc": "2026-12-21T18:04:32Z",
           "index_value": "100",
           "drawdown_pct": "0"
+        },
+        {
+          "date_utc": "2026-12-21T18:20:50Z",
+          "index_value": "100",
+          "drawdown_pct": "0"
+        },
+        {
+          "date_utc": "2026-12-21T18:25:50Z",
+          "index_value": "100",
+          "drawdown_pct": "0"
+        },
+        {
+          "date_utc": "2026-12-21T18:30:50Z",
+          "index_value": "100",
+          "drawdown_pct": "0"
         }
       ]
     },
     {
       "sleeve": "binance_spot_hold",
       "label_ko": "Binance 현물 장기",
-      "cumulative_return_pct": "-0.23",
-      "current_drawdown_pct": "-0.84",
+      "cumulative_return_pct": "-0.22",
+      "current_drawdown_pct": "-0.83",
       "max_drawdown_pct": "-0.94",
       "weight_pct": "8.78",
       "curve": [
@@ -853,6 +898,21 @@
           "date_utc": "2026-12-21T18:04:32Z",
           "index_value": "99.77",
           "drawdown_pct": "-0.84"
+        },
+        {
+          "date_utc": "2026-12-21T18:20:50Z",
+          "index_value": "99.73",
+          "drawdown_pct": "-0.88"
+        },
+        {
+          "date_utc": "2026-12-21T18:25:50Z",
+          "index_value": "99.95",
+          "drawdown_pct": "-0.67"
+        },
+        {
+          "date_utc": "2026-12-21T18:30:50Z",
+          "index_value": "99.78",
+          "drawdown_pct": "-0.83"
         }
       ]
     }
