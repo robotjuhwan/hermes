@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-21T16:33:33.648546Z",
+  "generated_at_utc": "2026-12-21T16:48:33.655768Z",
   "mode_label": "PAPER",
-  "headline_return_pct": "0.02",
+  "headline_return_pct": "0.05",
   "combined_curve": [
     {
       "date_utc": "2026-12-21T13:37:00Z",
@@ -128,6 +128,21 @@
       "date_utc": "2026-12-21T16:33:33Z",
       "index_value": "100.02",
       "drawdown_pct": "-1.20"
+    },
+    {
+      "date_utc": "2026-12-21T16:38:33Z",
+      "index_value": "100.01",
+      "drawdown_pct": "-1.21"
+    },
+    {
+      "date_utc": "2026-12-21T16:43:33Z",
+      "index_value": "100.02",
+      "drawdown_pct": "-1.20"
+    },
+    {
+      "date_utc": "2026-12-21T16:48:33Z",
+      "index_value": "100.05",
+      "drawdown_pct": "-1.17"
     }
   ],
   "sleeves": [
@@ -137,7 +152,7 @@
       "cumulative_return_pct": "0",
       "current_drawdown_pct": "-1.81",
       "max_drawdown_pct": "-1.81",
-      "weight_pct": "65.32",
+      "weight_pct": "65.30",
       "curve": [
         {
           "date_utc": "2026-12-21T13:37:00Z",
@@ -261,6 +276,21 @@
         },
         {
           "date_utc": "2026-12-21T16:33:33Z",
+          "index_value": "100",
+          "drawdown_pct": "-1.81"
+        },
+        {
+          "date_utc": "2026-12-21T16:38:33Z",
+          "index_value": "100",
+          "drawdown_pct": "-1.81"
+        },
+        {
+          "date_utc": "2026-12-21T16:43:33Z",
+          "index_value": "100",
+          "drawdown_pct": "-1.81"
+        },
+        {
+          "date_utc": "2026-12-21T16:48:33Z",
           "index_value": "100",
           "drawdown_pct": "-1.81"
         }
@@ -272,7 +302,7 @@
       "cumulative_return_pct": "0",
       "current_drawdown_pct": "0",
       "max_drawdown_pct": "0",
-      "weight_pct": "25.86",
+      "weight_pct": "25.85",
       "curve": [
         {
           "date_utc": "2026-12-21T13:37:00Z",
@@ -398,16 +428,31 @@
           "date_utc": "2026-12-21T16:33:33Z",
           "index_value": "100",
           "drawdown_pct": "0"
+        },
+        {
+          "date_utc": "2026-12-21T16:38:33Z",
+          "index_value": "100",
+          "drawdown_pct": "0"
+        },
+        {
+          "date_utc": "2026-12-21T16:43:33Z",
+          "index_value": "100",
+          "drawdown_pct": "0"
+        },
+        {
+          "date_utc": "2026-12-21T16:48:33Z",
+          "index_value": "100",
+          "drawdown_pct": "0"
         }
       ]
     },
     {
       "sleeve": "binance_spot_hold",
       "label_ko": "Binance 현물 장기",
-      "cumulative_return_pct": "0.22",
-      "current_drawdown_pct": "-0.28",
+      "cumulative_return_pct": "0.62",
+      "current_drawdown_pct": "0",
       "max_drawdown_pct": "-0.94",
-      "weight_pct": "8.81",
+      "weight_pct": "8.85",
       "curve": [
         {
           "date_utc": "2026-12-21T13:37:00Z",
@@ -533,6 +578,21 @@
           "date_utc": "2026-12-21T16:33:33Z",
           "index_value": "100.22",
           "drawdown_pct": "-0.28"
+        },
+        {
+          "date_utc": "2026-12-21T16:38:33Z",
+          "index_value": "100.16",
+          "drawdown_pct": "-0.34"
+        },
+        {
+          "date_utc": "2026-12-21T16:43:33Z",
+          "index_value": "100.26",
+          "drawdown_pct": "-0.24"
+        },
+        {
+          "date_utc": "2026-12-21T16:48:33Z",
+          "index_value": "100.62",
+          "drawdown_pct": "0"
         }
       ]
     }
@@ -541,39 +601,39 @@
     {
       "category": "kis_allocation",
       "label_ko": "KIS 자산배분",
-      "weight_pct": "65.32"
+      "weight_pct": "65.30"
     },
     {
       "category": "binance_futures",
       "label_ko": "Binance 선물",
-      "weight_pct": "25.86"
+      "weight_pct": "25.85"
     },
     {
       "category": "binance_spot_hold",
       "label_ko": "Binance 현물 장기",
-      "weight_pct": "8.81"
+      "weight_pct": "8.85"
     }
   ],
   "asset_class_allocation": [
     {
       "category": "equity",
       "label_ko": "개별주식",
-      "weight_pct": "59.75"
+      "weight_pct": "59.73"
     },
     {
       "category": "cash",
       "label_ko": "현금",
-      "weight_pct": "31.45"
+      "weight_pct": "31.44"
     },
     {
       "category": "crypto_spot",
       "label_ko": "크립토 현물",
-      "weight_pct": "8.80"
+      "weight_pct": "8.83"
     }
   ],
   "risk_metrics": {
-    "portfolio_drawdown_pct": "-1.20",
-    "max_drawdown_pct": "-1.20",
+    "portfolio_drawdown_pct": "-1.17",
+    "max_drawdown_pct": "-1.21",
     "decision_hit_rate_pct": null,
     "evaluated_decisions": 0,
     "avg_decision_return_pct": null,
