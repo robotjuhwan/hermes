@@ -1,0 +1,193 @@
+{
+  "schema_version": 1,
+  "generated_at_utc": "2026-12-21T14:00:23.082112Z",
+  "mode_label": "PAPER",
+  "headline_return_pct": "0.04",
+  "combined_curve": [
+    {
+      "date_utc": "2026-12-21T13:37:00Z",
+      "index_value": "100",
+      "drawdown_pct": "0"
+    },
+    {
+      "date_utc": "2026-12-21T13:39:14Z",
+      "index_value": "100.01",
+      "drawdown_pct": "0"
+    },
+    {
+      "date_utc": "2026-12-21T13:46:34Z",
+      "index_value": "100.00",
+      "drawdown_pct": "-0.01"
+    },
+    {
+      "date_utc": "2026-12-21T13:51:31Z",
+      "index_value": "100.02",
+      "drawdown_pct": "0"
+    },
+    {
+      "date_utc": "2026-12-21T14:00:22Z",
+      "index_value": "100.04",
+      "drawdown_pct": "0"
+    }
+  ],
+  "sleeves": [
+    {
+      "sleeve": "kis_allocation",
+      "label_ko": "KIS 자산배분",
+      "cumulative_return_pct": "0",
+      "current_drawdown_pct": "0",
+      "max_drawdown_pct": "0",
+      "weight_pct": "65.31",
+      "curve": [
+        {
+          "date_utc": "2026-12-21T13:37:00Z",
+          "index_value": "100",
+          "drawdown_pct": "0"
+        },
+        {
+          "date_utc": "2026-12-21T13:39:14Z",
+          "index_value": "100",
+          "drawdown_pct": "0"
+        },
+        {
+          "date_utc": "2026-12-21T13:46:34Z",
+          "index_value": "100",
+          "drawdown_pct": "0"
+        },
+        {
+          "date_utc": "2026-12-21T13:51:31Z",
+          "index_value": "100",
+          "drawdown_pct": "0"
+        },
+        {
+          "date_utc": "2026-12-21T14:00:22Z",
+          "index_value": "100",
+          "drawdown_pct": "0"
+        }
+      ]
+    },
+    {
+      "sleeve": "binance_futures",
+      "label_ko": "Binance 선물",
+      "cumulative_return_pct": "0",
+      "current_drawdown_pct": "0",
+      "max_drawdown_pct": "0",
+      "weight_pct": "25.86",
+      "curve": [
+        {
+          "date_utc": "2026-12-21T13:37:00Z",
+          "index_value": "100",
+          "drawdown_pct": "0"
+        },
+        {
+          "date_utc": "2026-12-21T13:39:14Z",
+          "index_value": "100",
+          "drawdown_pct": "0"
+        },
+        {
+          "date_utc": "2026-12-21T13:46:34Z",
+          "index_value": "100",
+          "drawdown_pct": "0"
+        },
+        {
+          "date_utc": "2026-12-21T13:51:31Z",
+          "index_value": "100",
+          "drawdown_pct": "0"
+        },
+        {
+          "date_utc": "2026-12-21T14:00:22Z",
+          "index_value": "100",
+          "drawdown_pct": "0"
+        }
+      ]
+    },
+    {
+      "sleeve": "binance_spot_hold",
+      "label_ko": "Binance 현물 장기",
+      "cumulative_return_pct": "0.42",
+      "current_drawdown_pct": "0",
+      "max_drawdown_pct": "-0.07",
+      "weight_pct": "8.83",
+      "curve": [
+        {
+          "date_utc": "2026-12-21T13:37:00Z",
+          "index_value": "100",
+          "drawdown_pct": "0"
+        },
+        {
+          "date_utc": "2026-12-21T13:39:14Z",
+          "index_value": "100.10",
+          "drawdown_pct": "0"
+        },
+        {
+          "date_utc": "2026-12-21T13:46:34Z",
+          "index_value": "100.03",
+          "drawdown_pct": "-0.07"
+        },
+        {
+          "date_utc": "2026-12-21T13:51:31Z",
+          "index_value": "100.21",
+          "drawdown_pct": "0"
+        },
+        {
+          "date_utc": "2026-12-21T14:00:22Z",
+          "index_value": "100.42",
+          "drawdown_pct": "0"
+        }
+      ]
+    }
+  ],
+  "sleeve_allocation": [
+    {
+      "category": "kis_allocation",
+      "label_ko": "KIS 자산배분",
+      "weight_pct": "65.31"
+    },
+    {
+      "category": "binance_futures",
+      "label_ko": "Binance 선물",
+      "weight_pct": "25.86"
+    },
+    {
+      "category": "binance_spot_hold",
+      "label_ko": "Binance 현물 장기",
+      "weight_pct": "8.83"
+    }
+  ],
+  "asset_class_allocation": [
+    {
+      "category": "equity",
+      "label_ko": "개별주식",
+      "weight_pct": "59.74"
+    },
+    {
+      "category": "cash",
+      "label_ko": "현금",
+      "weight_pct": "31.44"
+    },
+    {
+      "category": "crypto_spot",
+      "label_ko": "크립토 현물",
+      "weight_pct": "8.82"
+    }
+  ],
+  "risk_metrics": {
+    "portfolio_drawdown_pct": "0",
+    "max_drawdown_pct": "-0.01",
+    "decision_hit_rate_pct": null,
+    "evaluated_decisions": 0,
+    "avg_decision_return_pct": null,
+    "active_sleeves": 3
+  },
+  "journal": [
+    {
+      "id": "dec-cio-0b12",
+      "date_utc": "2026-12-21",
+      "role_label_ko": "통합 CIO",
+      "sleeve": "kis_allocation",
+      "status": "accepted",
+      "summary": "1) 하드 레일 위반 (최우선): 레인보우로보틱스가 KIS 계좌의 47.7%를 차지, 단일 종목 20% 한도를 대폭 초과. 즉각 6주 매도로 준수 필요. 미실현 수익 [금액비공개] 중 일부 확정 효과도 있음. 2) Binance 스팟 hold ratio: 현재 ~99.9%로 하드 레일 상한 70% 초과. 더스트 정리 + 주요 종목 일부 USDT 전환으로 55% 목표. 3) 크립토 시장 약세: BTC/ETH/SOL 모두 RSI 30~35로 과매도지만 1h 추세…"
+    }
+  ],
+  "disclaimer_ko": "모든 수치는 정규화 수익률(%) 및 실전 운용 계좌 비중(%)만 포함합니다. 절대 금액, 현금 잔고, 계좌번호, 관찰 계좌 정보는 원천 배제됩니다."
+}

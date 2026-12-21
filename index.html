@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HERMES Ultra — AI 자산관리 라이브 저널</title>
+  <meta name="description" content="Rust 기반 개인 AI 자산관리 비서 HERMES Ultra의 공개 성과 지표(비중%·수익률%·AI 투자 일지 전용)." />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <div class="bg-orb orb-1"></div>
+  <div class="bg-orb orb-2"></div>
+
+  <header class="site-header">
+    <div class="container header-row">
+      <div class="brand">
+        <div class="logo">H</div>
+        <div>
+          <div class="brand-title">HERMES Ultra</div>
+          <div class="brand-sub">AI Wealth Manager · Public Telemetry</div>
+        </div>
+      </div>
+      <div class="header-badges">
+        <span id="mode-badge" class="pill pill-mode">MODE: --</span>
+        <span class="pill pill-privacy">🔒 비중·수익률·일지 전용</span>
+        <span id="updated-at" class="pill pill-muted">업데이트 확인 중…</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div id="demo-banner" class="notice-banner hidden">
+      아직 실측 <code>snapshot.json</code>이 배포되지 않아 샘플 데이터를 표시하고 있습니다.
+    </div>
+
+    <section class="hero">
+      <div>
+        <span class="eyebrow">ZERO-INBOUND · ONE-WAY SNAPSHOT</span>
+        <h1>데이터와 안전장치로 운용되는<br /><span class="gradient-text">자율형 AI 자산관리 일지</span></h1>
+        <p class="hero-desc">
+          모든 절대 금액, 현금 잔고, 계좌번호, 관찰 계좌 정보는 Rust 타입 수준에서 원천 배제됩니다.
+          이 페이지는 오직 정규화 수익률(%), 자산군 비중(%), 리스크 지표, 그리고 정제된 AI 투자 일지만 단방향으로 공개합니다.
+        </p>
+      </div>
+      <div class="hero-metric-card">
+        <div class="metric-label">통합 정규화 수익률 (기준 = 100.0)</div>
+        <div id="headline-return" class="hero-return tabular">--</div>
+        <div class="hero-mini-row">
+          <div>
+            <span class="mini-label">현재 낙폭</span>
+            <strong id="kpi-cur-dd" class="tabular">--</strong>
+          </div>
+          <div>
+            <span class="mini-label">최대 낙폭 (MDD)</span>
+            <strong id="kpi-mdd" class="tabular">--</strong>
+          </div>
+          <div>
+            <span class="mini-label">전진 채점 적중률</span>
+            <strong id="kpi-hit-rate" class="tabular">--</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="card chart-card">
+      <div class="card-head">
+        <div>
+          <h2>누적 성과 곡선</h2>
+          <p class="card-sub">자본 입출금이 제거된 단위가격(unit_price) 기준 · 시작점 100.00</p>
+        </div>
+        <div id="curve-toggles" class="toggle-group">
+          <button type="button" class="chip active" data-series="combined">통합</button>
+          <button type="button" class="chip active" data-series="kis_allocation">KIS 자산배분</button>
+          <button type="button" class="chip active" data-series="binance_futures">Binance 선물</button>
+          <button type="button" class="chip active" data-series="binance_spot_hold">Binance 현물</button>
+        </div>
+      </div>
+      <div id="perf-chart" class="chart-stage">
+        <div class="empty">성과 데이터를 불러오는 중…</div>
+        <div id="chart-tooltip" class="tooltip"></div>
+      </div>
+    </section>
+
+    <section class="two-col">
+      <div class="card">
+        <div class="card-head">
+          <div>
+            <h2>실전 슬리브 비중</h2>
+            <p class="card-sub">운용 계좌 기준 상대 비중 (%)</p>
+          </div>
+        </div>
+        <div class="donut-layout">
+          <div id="donut-chart" class="donut-wrap"></div>
+          <div id="sleeve-legend" class="bar-list"></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-head">
+          <div>
+            <h2>자산군 배분</h2>
+            <p class="card-sub">실전 포트폴리오 내 자산군 비중 (%)</p>
+          </div>
+        </div>
+        <div id="asset-bars" class="bar-list"></div>
+      </div>
+    </section>
+
+    <section class="section-block">
+      <div class="section-title-row">
+        <h2>3대 운용 슬리브 현황</h2>
+        <span id="active-sleeves-badge" class="pill pill-muted">활성 --</span>
+      </div>
+      <div id="sleeve-cards" class="sleeve-grid"></div>
+    </section>
+
+    <section class="card">
+      <div class="card-head">
+        <div>
+          <h2>AI Wealth Manager 투자 일지</h2>
+          <p class="card-sub">금액·계좌·비밀값이 정제된 최근 CIO 및 데스크 의사결정 요약</p>
+        </div>
+        <span id="eval-meta" class="pill pill-muted">평가 건수 --</span>
+      </div>
+      <div id="journal-list" class="journal-list">
+        <div class="empty">투자 일지를 불러오는 중…</div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p id="disclaimer-text">
+        모든 수치는 정규화 수익률(%) 및 실전 운용 계좌 비중(%)만 포함합니다. 절대 금액, 현금 잔고, 계좌번호, 관찰 계좌 정보는 원천 배제됩니다.
+      </p>
+      <p class="footer-note">Powered by HERMES Ultra · Static GitHub Pages · No investment advice</p>
+    </div>
+  </footer>
+
+  <script src="./app.js"></script>
+</body>
+</html>
