@@ -325,6 +325,56 @@
     }).join("");
   }
 
+  function renderScorecard(data) {
+    const chips = document.getElementById("scorecard-sleeve-rates");
+    const rates = data.sleeve_hit_rates || [];
+    chips.innerHTML = rates.map(r => {
+      const hr = r.hit_rate_pct != null ? fmtPct(r.hit_rate_pct, false) : "--";
+      return `<span class="pill pill-muted tabular">${esc(r.label_ko)} <strong>${esc(hr)}</strong> (${esc(r.evaluated)}건)</span>`;
+    }).join("");
+
+    const list = document.getElementById("scorecard-list");
+    const rows = data.scorecard || [];
+    if (rows.length === 0) {
+      list.innerHTML = `<div class="empty">아직 채점 대상 의사결정이 없습니다.</div>`;
+      return;
+    }
+
+    const hPill = (label, val) => {
+      if (val == null) return `<span class="horizon-pill">${esc(label)} 대기</span>`;
+      const n = num(val);
+      return `<span class="horizon-pill tabular ${n >= 0 ? "pos" : "neg"}">${esc(label)} ${fmtPct(n)}</span>`;
+    };
+
+    list.innerHTML = rows.map(r => {
+      const verdict = r.latest_hit === true
+        ? `<span class="badge badge-accepted">적중</span>`
+        : r.latest_hit === false
+          ? `<span class="badge badge-rejected">빗나감</span>`
+          : `<span class="badge badge-note">채점 대기</span>`;
+      return `
+        <article class="scorecard-row">
+          <div class="scorecard-main">
+            <div class="journal-meta">
+              <div class="journal-badges">
+                ${verdict}
+                <strong style="color:#e2e8f0;">${esc(r.role_label_ko)}</strong>
+                <span>· ${esc(SERIES_META[r.sleeve]?.label || r.sleeve)}</span>
+              </div>
+              <span class="tabular">${esc(r.date_utc)}</span>
+            </div>
+            <p class="journal-text">${esc(r.summary)}</p>
+          </div>
+          <div class="scorecard-horizons">
+            ${hPill("T+1일", r.horizon_1d_pct)}
+            ${hPill("T+7일", r.horizon_7d_pct)}
+            ${hPill("T+30일", r.horizon_30d_pct)}
+          </div>
+        </article>
+      `;
+    }).join("");
+  }
+
   function renderJournal(entries) {
     const list = document.getElementById("journal-list");
     if (!entries || entries.length === 0) {
@@ -379,6 +429,7 @@
     renderDonut(data.sleeve_allocation);
     renderAssetBars(data.asset_class_allocation);
     renderSleeveCards(data.sleeves);
+    renderScorecard(data);
     renderJournal(data.journal);
     bindToggles();
   }).catch(() => {
