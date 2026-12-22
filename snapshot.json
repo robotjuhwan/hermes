@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-22T10:05:18.542685Z",
+  "generated_at_utc": "2026-12-22T10:20:18.528193Z",
   "mode_label": "LIVE",
   "headline_return_pct": "-1.28",
   "combined_curve": [
@@ -586,8 +586,8 @@
     },
     {
       "date_utc": "2026-12-22T01:38:59Z",
-      "index_value": "98.49",
-      "drawdown_pct": "-2.70"
+      "index_value": "98.48",
+      "drawdown_pct": "-2.71"
     },
     {
       "date_utc": "2026-12-22T01:44:00Z",
@@ -871,6 +871,21 @@
     },
     {
       "date_utc": "2026-12-22T10:00:24Z",
+      "index_value": "98.72",
+      "drawdown_pct": "-2.47"
+    },
+    {
+      "date_utc": "2026-12-22T10:06:55Z",
+      "index_value": "98.72",
+      "drawdown_pct": "-2.47"
+    },
+    {
+      "date_utc": "2026-12-22T10:11:55Z",
+      "index_value": "98.73",
+      "drawdown_pct": "-2.46"
+    },
+    {
+      "date_utc": "2026-12-22T10:16:55Z",
       "index_value": "98.72",
       "drawdown_pct": "-2.47"
     }
@@ -1728,14 +1743,29 @@
           "date_utc": "2026-12-22T10:00:24Z",
           "index_value": "98.19",
           "drawdown_pct": "-3.58"
+        },
+        {
+          "date_utc": "2026-12-22T10:06:55Z",
+          "index_value": "98.19",
+          "drawdown_pct": "-3.58"
+        },
+        {
+          "date_utc": "2026-12-22T10:11:55Z",
+          "index_value": "98.19",
+          "drawdown_pct": "-3.58"
+        },
+        {
+          "date_utc": "2026-12-22T10:16:55Z",
+          "index_value": "98.19",
+          "drawdown_pct": "-3.58"
         }
       ]
     },
     {
       "sleeve": "binance_futures",
       "label_ko": "Binance 선물",
-      "cumulative_return_pct": "-0.46",
-      "current_drawdown_pct": "-0.72",
+      "cumulative_return_pct": "-0.47",
+      "current_drawdown_pct": "-0.73",
       "max_drawdown_pct": "-1.05",
       "weight_pct": "26.04",
       "curve": [
@@ -2608,16 +2638,31 @@
           "date_utc": "2026-12-22T10:00:24Z",
           "index_value": "99.54",
           "drawdown_pct": "-0.72"
+        },
+        {
+          "date_utc": "2026-12-22T10:06:55Z",
+          "index_value": "99.53",
+          "drawdown_pct": "-0.73"
+        },
+        {
+          "date_utc": "2026-12-22T10:11:55Z",
+          "index_value": "99.54",
+          "drawdown_pct": "-0.72"
+        },
+        {
+          "date_utc": "2026-12-22T10:16:55Z",
+          "index_value": "99.53",
+          "drawdown_pct": "-0.73"
         }
       ]
     },
     {
       "sleeve": "binance_spot_hold",
       "label_ko": "Binance 현물 장기",
-      "cumulative_return_pct": "0.23",
-      "current_drawdown_pct": "-1.55",
+      "cumulative_return_pct": "0.20",
+      "current_drawdown_pct": "-1.58",
       "max_drawdown_pct": "-2.26",
-      "weight_pct": "8.92",
+      "weight_pct": "8.91",
       "curve": [
         {
           "date_utc": "2026-12-21T13:37:00Z",
@@ -3488,6 +3533,21 @@
           "date_utc": "2026-12-22T10:00:24Z",
           "index_value": "100.23",
           "drawdown_pct": "-1.55"
+        },
+        {
+          "date_utc": "2026-12-22T10:06:55Z",
+          "index_value": "100.23",
+          "drawdown_pct": "-1.55"
+        },
+        {
+          "date_utc": "2026-12-22T10:11:55Z",
+          "index_value": "100.26",
+          "drawdown_pct": "-1.52"
+        },
+        {
+          "date_utc": "2026-12-22T10:16:55Z",
+          "index_value": "100.20",
+          "drawdown_pct": "-1.58"
         }
       ]
     }
@@ -3506,29 +3566,29 @@
     {
       "category": "binance_spot_hold",
       "label_ko": "Binance 현물 장기",
-      "weight_pct": "8.92"
+      "weight_pct": "8.91"
     }
   ],
   "asset_class_allocation": [
     {
       "category": "equity",
       "label_ko": "개별주식",
-      "weight_pct": "43.46"
+      "weight_pct": "45.22"
     },
     {
       "category": "cash",
       "label_ko": "현금",
-      "weight_pct": "34.87"
-    },
-    {
-      "category": "crypto_perp",
-      "label_ko": "크립토 선물",
-      "weight_pct": "12.27"
+      "weight_pct": "36.18"
     },
     {
       "category": "crypto_spot",
       "label_ko": "크립토 현물",
-      "weight_pct": "9.40"
+      "weight_pct": "9.77"
+    },
+    {
+      "category": "crypto_perp",
+      "label_ko": "크립토 선물",
+      "weight_pct": "8.83"
     }
   ],
   "risk_metrics": {
@@ -3540,6 +3600,14 @@
     "active_sleeves": 3
   },
   "journal": [
+    {
+      "id": "dec-binance_",
+      "date_utc": "2026-12-22",
+      "role_label_ko": "Binance 데스크",
+      "sleeve": "binance_futures",
+      "status": "accepted",
+      "summary": "바이낸스 선물 데스크 판단 — 2026-12-22 10:06 UTC 포트폴리오 현황: - BTCUSDT Long 0.023 @ 45,520 | 현재가 45,369 | [금액비공개]T (-0.33%) - ETHUSDT Long 0.317 @ 1,504 | 현재가 1,467 | [금액비공개]T (-2.47%) - 가용 현금: [금액비공개]T | 총 자본: [금액비공개]T | 킬스위치: 모두 OFF BTCUSDT — HOLD 유지: 1h 추세 neutral, RSI…"
+    },
     {
       "id": "dec-kis_desk",
       "date_utc": "2026-12-22",
@@ -3590,6 +3658,17 @@
     }
   ],
   "scorecard": [
+    {
+      "decision_id": "dec-binance_",
+      "date_utc": "2026-12-22",
+      "role_label_ko": "Binance 데스크",
+      "sleeve": "binance_futures",
+      "summary": "바이낸스 선물 데스크 판단 — 2026-12-22 10:06 UTC 포트폴리오 현황: - BTCUSDT Long 0.023 @ 45,520 | 현재가 45,369 | [금액비공개]T (-0.33%) - ETHUSDT Long 0.317 @ 1,504 | 현재가 1,467 | [금액비공개]T (-2.47%) - 가용 현금: [금액비공개]T | 총 자본: [금액비공개]T | 킬스위치: 모두 OFF BTCUSDT — HOLD 유지: 1h 추세 neutral, RSI…",
+      "horizon_1d_pct": null,
+      "horizon_7d_pct": null,
+      "horizon_30d_pct": null,
+      "latest_hit": null
+    },
     {
       "decision_id": "dec-kis_desk",
       "date_utc": "2026-12-22",
