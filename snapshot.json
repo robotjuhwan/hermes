@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-22T02:49:28.449714Z",
+  "generated_at_utc": "2026-12-22T03:04:23.456171Z",
   "mode_label": "LIVE",
-  "headline_return_pct": "-1.40",
+  "headline_return_pct": "-1.39",
   "combined_curve": [
     {
       "date_utc": "2026-12-21T13:37:00Z",
@@ -61,38 +61,38 @@
     },
     {
       "date_utc": "2026-12-21T15:16:14Z",
-      "index_value": "101.21",
+      "index_value": "101.22",
       "drawdown_pct": "0"
     },
     {
       "date_utc": "2026-12-21T15:21:14Z",
       "index_value": "101.20",
-      "drawdown_pct": "-0.01"
+      "drawdown_pct": "-0.02"
     },
     {
       "date_utc": "2026-12-21T15:26:14Z",
       "index_value": "101.20",
-      "drawdown_pct": "-0.01"
+      "drawdown_pct": "-0.02"
     },
     {
       "date_utc": "2026-12-21T15:31:14Z",
       "index_value": "101.18",
-      "drawdown_pct": "-0.03"
+      "drawdown_pct": "-0.04"
     },
     {
       "date_utc": "2026-12-21T15:36:14Z",
-      "index_value": "101.20",
+      "index_value": "101.21",
       "drawdown_pct": "-0.01"
     },
     {
       "date_utc": "2026-12-21T15:41:14Z",
       "index_value": "101.20",
-      "drawdown_pct": "-0.01"
+      "drawdown_pct": "-0.02"
     },
     {
       "date_utc": "2026-12-21T15:46:14Z",
       "index_value": "101.21",
-      "drawdown_pct": "0"
+      "drawdown_pct": "-0.01"
     },
     {
       "date_utc": "2026-12-21T15:51:14Z",
@@ -621,8 +621,8 @@
     },
     {
       "date_utc": "2026-12-22T02:14:00Z",
-      "index_value": "98.51",
-      "drawdown_pct": "-2.68"
+      "index_value": "98.50",
+      "drawdown_pct": "-2.69"
     },
     {
       "date_utc": "2026-12-22T02:19:00Z",
@@ -653,16 +653,31 @@
       "date_utc": "2026-12-22T02:49:21Z",
       "index_value": "98.60",
       "drawdown_pct": "-2.59"
+    },
+    {
+      "date_utc": "2026-12-22T02:49:29Z",
+      "index_value": "98.60",
+      "drawdown_pct": "-2.59"
+    },
+    {
+      "date_utc": "2026-12-22T02:54:29Z",
+      "index_value": "98.55",
+      "drawdown_pct": "-2.64"
+    },
+    {
+      "date_utc": "2026-12-22T02:59:29Z",
+      "index_value": "98.61",
+      "drawdown_pct": "-2.58"
     }
   ],
   "sleeves": [
     {
       "sleeve": "kis_allocation",
       "label_ko": "KIS 자산배분",
-      "cumulative_return_pct": "-2.32",
-      "current_drawdown_pct": "-4.08",
+      "cumulative_return_pct": "-2.28",
+      "current_drawdown_pct": "-4.05",
       "max_drawdown_pct": "-4.90",
-      "weight_pct": "64.80",
+      "weight_pct": "64.82",
       "curve": [
         {
           "date_utc": "2026-12-21T13:37:00Z",
@@ -1288,16 +1303,31 @@
           "date_utc": "2026-12-22T02:49:21Z",
           "index_value": "97.68",
           "drawdown_pct": "-4.08"
+        },
+        {
+          "date_utc": "2026-12-22T02:49:29Z",
+          "index_value": "97.68",
+          "drawdown_pct": "-4.08"
+        },
+        {
+          "date_utc": "2026-12-22T02:54:29Z",
+          "index_value": "97.63",
+          "drawdown_pct": "-4.13"
+        },
+        {
+          "date_utc": "2026-12-22T02:59:29Z",
+          "index_value": "97.72",
+          "drawdown_pct": "-4.05"
         }
       ]
     },
     {
       "sleeve": "binance_futures",
       "label_ko": "Binance 선물",
-      "cumulative_return_pct": "-0.04",
-      "current_drawdown_pct": "-0.04",
-      "max_drawdown_pct": "-0.04",
-      "weight_pct": "26.18",
+      "cumulative_return_pct": "-0.06",
+      "current_drawdown_pct": "-0.06",
+      "max_drawdown_pct": "-0.06",
+      "weight_pct": "26.17",
       "curve": [
         {
           "date_utc": "2026-12-21T13:37:00Z",
@@ -1948,16 +1978,31 @@
           "date_utc": "2026-12-22T02:49:21Z",
           "index_value": "99.96",
           "drawdown_pct": "-0.04"
+        },
+        {
+          "date_utc": "2026-12-22T02:49:29Z",
+          "index_value": "99.96",
+          "drawdown_pct": "-0.04"
+        },
+        {
+          "date_utc": "2026-12-22T02:54:29Z",
+          "index_value": "99.94",
+          "drawdown_pct": "-0.06"
+        },
+        {
+          "date_utc": "2026-12-22T02:59:29Z",
+          "index_value": "99.94",
+          "drawdown_pct": "-0.06"
         }
       ]
     },
     {
       "sleeve": "binance_spot_hold",
       "label_ko": "Binance 현물 장기",
-      "cumulative_return_pct": "1.23",
-      "current_drawdown_pct": "-0.03",
+      "cumulative_return_pct": "1.16",
+      "current_drawdown_pct": "-0.10",
       "max_drawdown_pct": "-1.56",
-      "weight_pct": "9.02",
+      "weight_pct": "9.01",
       "curve": [
         {
           "date_utc": "2026-12-21T13:37:00Z",
@@ -2608,6 +2653,21 @@
           "date_utc": "2026-12-22T02:49:21Z",
           "index_value": "101.23",
           "drawdown_pct": "-0.03"
+        },
+        {
+          "date_utc": "2026-12-22T02:49:29Z",
+          "index_value": "101.24",
+          "drawdown_pct": "-0.02"
+        },
+        {
+          "date_utc": "2026-12-22T02:54:29Z",
+          "index_value": "101.15",
+          "drawdown_pct": "-0.11"
+        },
+        {
+          "date_utc": "2026-12-22T02:59:29Z",
+          "index_value": "101.16",
+          "drawdown_pct": "-0.10"
         }
       ]
     }
@@ -2616,43 +2676,43 @@
     {
       "category": "kis_allocation",
       "label_ko": "KIS 자산배분",
-      "weight_pct": "64.80"
+      "weight_pct": "64.82"
     },
     {
       "category": "binance_futures",
       "label_ko": "Binance 선물",
-      "weight_pct": "26.18"
+      "weight_pct": "26.17"
     },
     {
       "category": "binance_spot_hold",
       "label_ko": "Binance 현물 장기",
-      "weight_pct": "9.02"
+      "weight_pct": "9.01"
     }
   ],
   "asset_class_allocation": [
     {
       "category": "equity",
       "label_ko": "개별주식",
-      "weight_pct": "44.92"
+      "weight_pct": "43.19"
     },
     {
       "category": "cash",
       "label_ko": "현금",
-      "weight_pct": "33.85"
+      "weight_pct": "34.92"
     },
     {
       "category": "crypto_perp",
       "label_ko": "크립토 선물",
-      "weight_pct": "12.02"
+      "weight_pct": "12.39"
     },
     {
       "category": "crypto_spot",
       "label_ko": "크립토 현물",
-      "weight_pct": "9.21"
+      "weight_pct": "9.50"
     }
   ],
   "risk_metrics": {
-    "portfolio_drawdown_pct": "-2.59",
+    "portfolio_drawdown_pct": "-2.58",
     "max_drawdown_pct": "-3.19",
     "decision_hit_rate_pct": null,
     "evaluated_decisions": 0,
@@ -2660,6 +2720,14 @@
     "active_sleeves": 3
   },
   "journal": [
+    {
+      "id": "dec-kis_desk",
+      "date_utc": "2026-12-22",
+      "role_label_ko": "KIS 데스크",
+      "sleeve": "kis_allocation",
+      "status": "accepted",
+      "summary": "■ 핵심 액션: 레인보우로보틱스(277810) 하드 레일 위반 — 1주 추가 매도 결정 재발행 【상황 재확인】 현재 포트폴리오 스냅샷(02:49 UTC) 기준 레인보우로보틱스 5주 보유, 실시간 시세 [금액비공개](-4.56%), 시가 [금액비공개] / KIS 계좌 총자산 [금액비공개] = 23.3%로 단일 종목 20% 하드 레일 여전히 초과 중. 【직전 결정 집행 현황】 - 00:09 UTC: 10주→4주 목표 첫 결정 → 00:12 UTC 5주 매도 체결(…"
+    },
     {
       "id": "dec-binance_",
       "date_utc": "2026-12-22",
@@ -2702,6 +2770,17 @@
     }
   ],
   "scorecard": [
+    {
+      "decision_id": "dec-kis_desk",
+      "date_utc": "2026-12-22",
+      "role_label_ko": "KIS 데스크",
+      "sleeve": "kis_allocation",
+      "summary": "■ 핵심 액션: 레인보우로보틱스(277810) 하드 레일 위반 — 1주 추가 매도 결정 재발행 【상황 재확인】 현재 포트폴리오 스냅샷(02:49 UTC) 기준 레인보우로보틱스 5주 보유, 실시간 시세 [금액비공개](-4.56%), 시가 [금액비공개] / KIS 계좌 총자산 [금액비공개] = 23.3%로 단일 종목 20% 하드 레일 여전히 초과 중. 【직전 결정 집행 현황】 - 00:09 UTC: 10주→4주 목표 첫 결정 → 00:12 UTC 5주 매도 체결(…",
+      "horizon_1d_pct": null,
+      "horizon_7d_pct": null,
+      "horizon_30d_pct": null,
+      "latest_hit": null
+    },
     {
       "decision_id": "dec-binance_",
       "date_utc": "2026-12-22",
