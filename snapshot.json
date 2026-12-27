@@ -1,913 +1,913 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-27T19:58:20.954848Z",
+  "generated_at_utc": "2026-12-27T20:13:20.581646Z",
   "mode_label": "LIVE",
-  "headline_return_pct": "0.55",
+  "headline_return_pct": "0.47",
   "combined_curve": [
     {
-      "date_utc": "2026-12-27T04:52:17Z",
-      "index_value": "100",
-      "drawdown_pct": "0"
-    },
-    {
-      "date_utc": "2026-12-27T04:57:17Z",
-      "index_value": "100",
-      "drawdown_pct": "0"
-    },
-    {
-      "date_utc": "2026-12-27T05:02:17Z",
-      "index_value": "100.03",
-      "drawdown_pct": "0"
-    },
-    {
       "date_utc": "2026-12-27T05:07:17Z",
-      "index_value": "100.02",
-      "drawdown_pct": "-0.01"
+      "index_value": "100",
+      "drawdown_pct": "0"
     },
     {
       "date_utc": "2026-12-27T05:12:17Z",
-      "index_value": "100.01",
-      "drawdown_pct": "-0.02"
+      "index_value": "100",
+      "drawdown_pct": "0"
     },
     {
       "date_utc": "2026-12-27T05:17:17Z",
-      "index_value": "100.00",
-      "drawdown_pct": "-0.03"
+      "index_value": "99.99",
+      "drawdown_pct": "-0.01"
     },
     {
       "date_utc": "2026-12-27T05:22:17Z",
-      "index_value": "100.01",
-      "drawdown_pct": "-0.02"
+      "index_value": "99.99",
+      "drawdown_pct": "-0.01"
     },
     {
       "date_utc": "2026-12-27T05:27:17Z",
-      "index_value": "100.01",
-      "drawdown_pct": "-0.02"
+      "index_value": "99.99",
+      "drawdown_pct": "-0.01"
     },
     {
       "date_utc": "2026-12-27T05:32:17Z",
-      "index_value": "100.04",
+      "index_value": "100.02",
       "drawdown_pct": "0"
     },
     {
       "date_utc": "2026-12-27T05:37:17Z",
-      "index_value": "100.03",
-      "drawdown_pct": "-0.01"
+      "index_value": "100.02",
+      "drawdown_pct": "0"
     },
     {
       "date_utc": "2026-12-27T05:42:17Z",
-      "index_value": "100.05",
+      "index_value": "100.03",
       "drawdown_pct": "0"
     },
     {
       "date_utc": "2026-12-27T05:47:17Z",
-      "index_value": "100.03",
+      "index_value": "100.01",
       "drawdown_pct": "-0.02"
     },
     {
       "date_utc": "2026-12-27T05:52:17Z",
-      "index_value": "100.02",
-      "drawdown_pct": "-0.03"
+      "index_value": "100.01",
+      "drawdown_pct": "-0.02"
     },
     {
       "date_utc": "2026-12-27T05:57:17Z",
-      "index_value": "100.02",
-      "drawdown_pct": "-0.03"
+      "index_value": "100.01",
+      "drawdown_pct": "-0.02"
     },
     {
       "date_utc": "2026-12-27T06:02:17Z",
-      "index_value": "100.02",
-      "drawdown_pct": "-0.03"
+      "index_value": "100.01",
+      "drawdown_pct": "-0.02"
     },
     {
       "date_utc": "2026-12-27T06:07:17Z",
-      "index_value": "100.02",
-      "drawdown_pct": "-0.03"
+      "index_value": "100.01",
+      "drawdown_pct": "-0.02"
     },
     {
       "date_utc": "2026-12-27T06:12:17Z",
-      "index_value": "99.99",
+      "index_value": "99.97",
       "drawdown_pct": "-0.06"
     },
     {
       "date_utc": "2026-12-27T06:17:17Z",
-      "index_value": "100.02",
-      "drawdown_pct": "-0.03"
-    },
-    {
-      "date_utc": "2026-12-27T06:22:17Z",
-      "index_value": "100.00",
-      "drawdown_pct": "-0.05"
-    },
-    {
-      "date_utc": "2026-12-27T06:27:17Z",
-      "index_value": "100.03",
+      "index_value": "100.01",
       "drawdown_pct": "-0.02"
     },
     {
+      "date_utc": "2026-12-27T06:22:17Z",
+      "index_value": "99.99",
+      "drawdown_pct": "-0.04"
+    },
+    {
+      "date_utc": "2026-12-27T06:27:17Z",
+      "index_value": "100.02",
+      "drawdown_pct": "-0.01"
+    },
+    {
       "date_utc": "2026-12-27T06:32:17Z",
-      "index_value": "100.04",
+      "index_value": "100.02",
       "drawdown_pct": "-0.01"
     },
     {
       "date_utc": "2026-12-27T06:37:17Z",
-      "index_value": "100.08",
+      "index_value": "100.06",
       "drawdown_pct": "0"
     },
     {
       "date_utc": "2026-12-27T06:42:17Z",
-      "index_value": "100.07",
-      "drawdown_pct": "-0.01"
+      "index_value": "100.06",
+      "drawdown_pct": "0"
     },
     {
       "date_utc": "2026-12-27T06:47:17Z",
-      "index_value": "100.08",
+      "index_value": "100.07",
       "drawdown_pct": "0"
     },
     {
       "date_utc": "2026-12-27T06:52:17Z",
-      "index_value": "100.09",
+      "index_value": "100.07",
       "drawdown_pct": "0"
     },
     {
       "date_utc": "2026-12-27T06:57:17Z",
-      "index_value": "100.08",
+      "index_value": "100.06",
       "drawdown_pct": "-0.01"
     },
     {
       "date_utc": "2026-12-27T07:02:17Z",
-      "index_value": "100.13",
+      "index_value": "100.12",
       "drawdown_pct": "0"
     },
     {
       "date_utc": "2026-12-27T07:07:17Z",
-      "index_value": "100.15",
+      "index_value": "100.13",
       "drawdown_pct": "0"
     },
     {
       "date_utc": "2026-12-27T07:12:17Z",
-      "index_value": "100.13",
-      "drawdown_pct": "-0.02"
+      "index_value": "100.12",
+      "drawdown_pct": "-0.01"
     },
     {
       "date_utc": "2026-12-27T07:17:17Z",
-      "index_value": "100.15",
+      "index_value": "100.13",
       "drawdown_pct": "0"
     },
     {
       "date_utc": "2026-12-27T07:22:17Z",
-      "index_value": "100.16",
+      "index_value": "100.15",
       "drawdown_pct": "0"
     },
     {
       "date_utc": "2026-12-27T07:27:17Z",
-      "index_value": "100.16",
-      "drawdown_pct": "0"
-    },
-    {
-      "date_utc": "2026-12-27T07:32:17Z",
-      "index_value": "100.15",
+      "index_value": "100.14",
       "drawdown_pct": "-0.01"
     },
     {
+      "date_utc": "2026-12-27T07:32:17Z",
+      "index_value": "100.13",
+      "drawdown_pct": "-0.02"
+    },
+    {
       "date_utc": "2026-12-27T07:37:17Z",
-      "index_value": "100.27",
+      "index_value": "100.25",
       "drawdown_pct": "0"
     },
     {
       "date_utc": "2026-12-27T07:42:17Z",
-      "index_value": "100.26",
-      "drawdown_pct": "-0.01"
+      "index_value": "100.25",
+      "drawdown_pct": "0"
     },
     {
       "date_utc": "2026-12-27T07:47:17Z",
-      "index_value": "100.23",
-      "drawdown_pct": "-0.04"
-    },
-    {
-      "date_utc": "2026-12-27T07:52:17Z",
       "index_value": "100.22",
-      "drawdown_pct": "-0.05"
-    },
-    {
-      "date_utc": "2026-12-27T07:57:17Z",
-      "index_value": "100.24",
       "drawdown_pct": "-0.03"
     },
     {
-      "date_utc": "2026-12-27T08:02:17Z",
-      "index_value": "100.23",
+      "date_utc": "2026-12-27T07:52:17Z",
+      "index_value": "100.21",
       "drawdown_pct": "-0.04"
     },
     {
-      "date_utc": "2026-12-27T08:07:17Z",
+      "date_utc": "2026-12-27T07:57:17Z",
+      "index_value": "100.23",
+      "drawdown_pct": "-0.02"
+    },
+    {
+      "date_utc": "2026-12-27T08:02:17Z",
       "index_value": "100.22",
-      "drawdown_pct": "-0.05"
+      "drawdown_pct": "-0.03"
+    },
+    {
+      "date_utc": "2026-12-27T08:07:17Z",
+      "index_value": "100.21",
+      "drawdown_pct": "-0.04"
     },
     {
       "date_utc": "2026-12-27T08:12:17Z",
-      "index_value": "100.25",
+      "index_value": "100.23",
       "drawdown_pct": "-0.02"
     },
     {
       "date_utc": "2026-12-27T08:17:17Z",
-      "index_value": "100.26",
+      "index_value": "100.24",
       "drawdown_pct": "-0.01"
     },
     {
       "date_utc": "2026-12-27T08:22:17Z",
-      "index_value": "100.29",
+      "index_value": "100.27",
       "drawdown_pct": "0"
     },
     {
       "date_utc": "2026-12-27T08:27:17Z",
-      "index_value": "100.35",
+      "index_value": "100.34",
       "drawdown_pct": "0"
     },
     {
       "date_utc": "2026-12-27T08:32:17Z",
-      "index_value": "100.34",
+      "index_value": "100.33",
       "drawdown_pct": "-0.01"
     },
     {
       "date_utc": "2026-12-27T08:37:17Z",
-      "index_value": "100.32",
+      "index_value": "100.31",
       "drawdown_pct": "-0.03"
     },
     {
       "date_utc": "2026-12-27T08:42:17Z",
-      "index_value": "100.37",
+      "index_value": "100.35",
       "drawdown_pct": "0"
     },
     {
       "date_utc": "2026-12-27T08:47:17Z",
-      "index_value": "100.36",
+      "index_value": "100.34",
       "drawdown_pct": "-0.01"
     },
     {
       "date_utc": "2026-12-27T08:52:17Z",
-      "index_value": "100.40",
+      "index_value": "100.39",
       "drawdown_pct": "0"
     },
     {
       "date_utc": "2026-12-27T08:57:17Z",
-      "index_value": "100.39",
-      "drawdown_pct": "-0.01"
+      "index_value": "100.37",
+      "drawdown_pct": "-0.02"
     },
     {
       "date_utc": "2026-12-27T09:02:17Z",
-      "index_value": "100.35",
+      "index_value": "100.34",
       "drawdown_pct": "-0.05"
     },
     {
       "date_utc": "2026-12-27T09:12:15Z",
-      "index_value": "100.34",
+      "index_value": "100.33",
       "drawdown_pct": "-0.06"
     },
     {
       "date_utc": "2026-12-27T09:17:15Z",
-      "index_value": "100.36",
-      "drawdown_pct": "-0.04"
+      "index_value": "100.34",
+      "drawdown_pct": "-0.05"
     },
     {
       "date_utc": "2026-12-27T09:22:15Z",
-      "index_value": "100.37",
+      "index_value": "100.36",
       "drawdown_pct": "-0.03"
     },
     {
       "date_utc": "2026-12-27T09:27:15Z",
-      "index_value": "100.38",
+      "index_value": "100.37",
       "drawdown_pct": "-0.02"
     },
     {
       "date_utc": "2026-12-27T09:32:15Z",
-      "index_value": "100.33",
+      "index_value": "100.32",
       "drawdown_pct": "-0.07"
     },
     {
       "date_utc": "2026-12-27T09:37:15Z",
-      "index_value": "100.30",
-      "drawdown_pct": "-0.10"
+      "index_value": "100.28",
+      "drawdown_pct": "-0.11"
     },
     {
       "date_utc": "2026-12-27T09:42:15Z",
-      "index_value": "100.34",
+      "index_value": "100.33",
       "drawdown_pct": "-0.06"
     },
     {
       "date_utc": "2026-12-27T09:47:15Z",
-      "index_value": "100.35",
+      "index_value": "100.34",
       "drawdown_pct": "-0.05"
     },
     {
       "date_utc": "2026-12-27T09:52:15Z",
-      "index_value": "100.31",
-      "drawdown_pct": "-0.09"
+      "index_value": "100.29",
+      "drawdown_pct": "-0.10"
     },
     {
       "date_utc": "2026-12-27T09:57:15Z",
-      "index_value": "100.29",
+      "index_value": "100.28",
       "drawdown_pct": "-0.11"
     },
     {
       "date_utc": "2026-12-27T10:02:15Z",
-      "index_value": "100.29",
-      "drawdown_pct": "-0.11"
+      "index_value": "100.27",
+      "drawdown_pct": "-0.12"
     },
     {
       "date_utc": "2026-12-27T10:07:15Z",
-      "index_value": "100.22",
+      "index_value": "100.21",
       "drawdown_pct": "-0.18"
     },
     {
       "date_utc": "2026-12-27T10:12:15Z",
-      "index_value": "100.24",
-      "drawdown_pct": "-0.16"
+      "index_value": "100.22",
+      "drawdown_pct": "-0.17"
     },
     {
       "date_utc": "2026-12-27T10:17:15Z",
-      "index_value": "100.30",
-      "drawdown_pct": "-0.10"
+      "index_value": "100.28",
+      "drawdown_pct": "-0.11"
     },
     {
       "date_utc": "2026-12-27T10:22:35Z",
-      "index_value": "100.29",
+      "index_value": "100.28",
       "drawdown_pct": "-0.11"
     },
     {
       "date_utc": "2026-12-27T10:27:35Z",
-      "index_value": "100.31",
-      "drawdown_pct": "-0.09"
+      "index_value": "100.29",
+      "drawdown_pct": "-0.10"
     },
     {
       "date_utc": "2026-12-27T10:32:35Z",
-      "index_value": "100.30",
+      "index_value": "100.29",
       "drawdown_pct": "-0.10"
     },
     {
       "date_utc": "2026-12-27T10:37:35Z",
-      "index_value": "100.31",
+      "index_value": "100.30",
       "drawdown_pct": "-0.09"
     },
     {
       "date_utc": "2026-12-27T10:42:35Z",
-      "index_value": "100.28",
-      "drawdown_pct": "-0.12"
+      "index_value": "100.26",
+      "drawdown_pct": "-0.13"
     },
     {
       "date_utc": "2026-12-27T10:47:35Z",
-      "index_value": "100.25",
+      "index_value": "100.24",
       "drawdown_pct": "-0.15"
     },
     {
       "date_utc": "2026-12-27T10:52:35Z",
-      "index_value": "100.28",
+      "index_value": "100.27",
       "drawdown_pct": "-0.12"
     },
     {
       "date_utc": "2026-12-27T10:57:35Z",
-      "index_value": "100.29",
+      "index_value": "100.28",
       "drawdown_pct": "-0.11"
     },
     {
       "date_utc": "2026-12-27T11:02:35Z",
-      "index_value": "100.29",
+      "index_value": "100.28",
       "drawdown_pct": "-0.11"
     },
     {
       "date_utc": "2026-12-27T11:07:35Z",
-      "index_value": "100.34",
-      "drawdown_pct": "-0.06"
+      "index_value": "100.32",
+      "drawdown_pct": "-0.07"
     },
     {
       "date_utc": "2026-12-27T11:12:35Z",
-      "index_value": "100.28",
+      "index_value": "100.27",
       "drawdown_pct": "-0.12"
     },
     {
       "date_utc": "2026-12-27T11:17:35Z",
-      "index_value": "100.30",
+      "index_value": "100.29",
       "drawdown_pct": "-0.10"
     },
     {
       "date_utc": "2026-12-27T11:22:35Z",
-      "index_value": "100.29",
+      "index_value": "100.28",
       "drawdown_pct": "-0.11"
     },
     {
       "date_utc": "2026-12-27T11:27:35Z",
-      "index_value": "100.27",
+      "index_value": "100.26",
       "drawdown_pct": "-0.13"
     },
     {
       "date_utc": "2026-12-27T11:32:35Z",
-      "index_value": "100.27",
+      "index_value": "100.26",
       "drawdown_pct": "-0.13"
     },
     {
       "date_utc": "2026-12-27T11:37:35Z",
-      "index_value": "100.26",
+      "index_value": "100.25",
       "drawdown_pct": "-0.14"
     },
     {
       "date_utc": "2026-12-27T11:42:35Z",
-      "index_value": "100.28",
+      "index_value": "100.27",
       "drawdown_pct": "-0.12"
     },
     {
       "date_utc": "2026-12-27T11:47:35Z",
-      "index_value": "100.32",
+      "index_value": "100.31",
       "drawdown_pct": "-0.08"
     },
     {
       "date_utc": "2026-12-27T11:52:35Z",
-      "index_value": "100.36",
-      "drawdown_pct": "-0.04"
+      "index_value": "100.34",
+      "drawdown_pct": "-0.05"
     },
     {
       "date_utc": "2026-12-27T11:57:35Z",
-      "index_value": "100.42",
+      "index_value": "100.40",
       "drawdown_pct": "0"
     },
     {
       "date_utc": "2026-12-27T12:02:35Z",
-      "index_value": "100.40",
+      "index_value": "100.38",
       "drawdown_pct": "-0.02"
     },
     {
       "date_utc": "2026-12-27T12:07:35Z",
-      "index_value": "100.36",
-      "drawdown_pct": "-0.06"
+      "index_value": "100.35",
+      "drawdown_pct": "-0.05"
     },
     {
       "date_utc": "2026-12-27T12:12:35Z",
-      "index_value": "100.40",
-      "drawdown_pct": "-0.02"
+      "index_value": "100.39",
+      "drawdown_pct": "-0.01"
     },
     {
       "date_utc": "2026-12-27T12:17:35Z",
-      "index_value": "100.35",
-      "drawdown_pct": "-0.07"
+      "index_value": "100.34",
+      "drawdown_pct": "-0.06"
     },
     {
       "date_utc": "2026-12-27T12:22:35Z",
-      "index_value": "100.28",
-      "drawdown_pct": "-0.14"
+      "index_value": "100.27",
+      "drawdown_pct": "-0.13"
     },
     {
       "date_utc": "2026-12-27T12:27:35Z",
-      "index_value": "100.27",
+      "index_value": "100.25",
       "drawdown_pct": "-0.15"
     },
     {
       "date_utc": "2026-12-27T12:32:35Z",
-      "index_value": "100.25",
-      "drawdown_pct": "-0.17"
+      "index_value": "100.24",
+      "drawdown_pct": "-0.16"
     },
     {
       "date_utc": "2026-12-27T12:37:35Z",
-      "index_value": "100.28",
-      "drawdown_pct": "-0.14"
-    },
-    {
-      "date_utc": "2026-12-27T12:42:35Z",
-      "index_value": "100.28",
-      "drawdown_pct": "-0.14"
-    },
-    {
-      "date_utc": "2026-12-27T12:47:35Z",
-      "index_value": "100.29",
+      "index_value": "100.27",
       "drawdown_pct": "-0.13"
     },
     {
-      "date_utc": "2026-12-27T12:52:35Z",
-      "index_value": "100.30",
+      "date_utc": "2026-12-27T12:42:35Z",
+      "index_value": "100.27",
+      "drawdown_pct": "-0.13"
+    },
+    {
+      "date_utc": "2026-12-27T12:47:35Z",
+      "index_value": "100.28",
       "drawdown_pct": "-0.12"
     },
     {
+      "date_utc": "2026-12-27T12:52:35Z",
+      "index_value": "100.29",
+      "drawdown_pct": "-0.11"
+    },
+    {
       "date_utc": "2026-12-27T12:57:35Z",
-      "index_value": "100.28",
-      "drawdown_pct": "-0.14"
+      "index_value": "100.27",
+      "drawdown_pct": "-0.13"
     },
     {
       "date_utc": "2026-12-27T13:02:35Z",
-      "index_value": "100.30",
+      "index_value": "100.28",
       "drawdown_pct": "-0.12"
     },
     {
       "date_utc": "2026-12-27T13:07:35Z",
-      "index_value": "100.31",
-      "drawdown_pct": "-0.11"
-    },
-    {
-      "date_utc": "2026-12-27T13:12:35Z",
-      "index_value": "100.31",
-      "drawdown_pct": "-0.11"
-    },
-    {
-      "date_utc": "2026-12-27T13:17:35Z",
-      "index_value": "100.32",
+      "index_value": "100.30",
       "drawdown_pct": "-0.10"
     },
     {
-      "date_utc": "2026-12-27T13:22:35Z",
+      "date_utc": "2026-12-27T13:12:35Z",
+      "index_value": "100.30",
+      "drawdown_pct": "-0.10"
+    },
+    {
+      "date_utc": "2026-12-27T13:17:35Z",
       "index_value": "100.31",
+      "drawdown_pct": "-0.09"
+    },
+    {
+      "date_utc": "2026-12-27T13:22:35Z",
+      "index_value": "100.29",
       "drawdown_pct": "-0.11"
     },
     {
       "date_utc": "2026-12-27T13:27:35Z",
-      "index_value": "100.33",
+      "index_value": "100.31",
       "drawdown_pct": "-0.09"
     },
     {
       "date_utc": "2026-12-27T13:32:35Z",
-      "index_value": "100.29",
+      "index_value": "100.27",
       "drawdown_pct": "-0.13"
     },
     {
       "date_utc": "2026-12-27T13:37:35Z",
-      "index_value": "99.99",
+      "index_value": "99.97",
       "drawdown_pct": "-0.43"
     },
     {
       "date_utc": "2026-12-27T13:42:35Z",
-      "index_value": "100.04",
+      "index_value": "100.02",
       "drawdown_pct": "-0.38"
     },
     {
       "date_utc": "2026-12-27T13:47:35Z",
-      "index_value": "100.05",
+      "index_value": "100.03",
       "drawdown_pct": "-0.37"
     },
     {
       "date_utc": "2026-12-27T13:52:35Z",
-      "index_value": "100.09",
+      "index_value": "100.07",
       "drawdown_pct": "-0.33"
     },
     {
       "date_utc": "2026-12-27T13:57:35Z",
-      "index_value": "100.18",
-      "drawdown_pct": "-0.24"
+      "index_value": "100.17",
+      "drawdown_pct": "-0.23"
     },
     {
       "date_utc": "2026-12-27T14:02:35Z",
-      "index_value": "100.19",
+      "index_value": "100.17",
       "drawdown_pct": "-0.23"
     },
     {
       "date_utc": "2026-12-27T14:07:35Z",
-      "index_value": "100.20",
-      "drawdown_pct": "-0.22"
+      "index_value": "100.19",
+      "drawdown_pct": "-0.21"
     },
     {
       "date_utc": "2026-12-27T14:12:35Z",
-      "index_value": "100.30",
+      "index_value": "100.28",
       "drawdown_pct": "-0.12"
     },
     {
       "date_utc": "2026-12-27T14:17:35Z",
-      "index_value": "100.26",
+      "index_value": "100.24",
       "drawdown_pct": "-0.16"
     },
     {
       "date_utc": "2026-12-27T14:23:09Z",
-      "index_value": "100.26",
+      "index_value": "100.24",
       "drawdown_pct": "-0.16"
     },
     {
       "date_utc": "2026-12-27T14:28:09Z",
-      "index_value": "100.30",
-      "drawdown_pct": "-0.12"
+      "index_value": "100.29",
+      "drawdown_pct": "-0.11"
     },
     {
       "date_utc": "2026-12-27T14:33:09Z",
-      "index_value": "100.34",
-      "drawdown_pct": "-0.08"
+      "index_value": "100.33",
+      "drawdown_pct": "-0.07"
     },
     {
       "date_utc": "2026-12-27T14:38:09Z",
-      "index_value": "100.36",
+      "index_value": "100.34",
       "drawdown_pct": "-0.06"
     },
     {
       "date_utc": "2026-12-27T14:43:07Z",
-      "index_value": "100.31",
-      "drawdown_pct": "-0.11"
+      "index_value": "100.30",
+      "drawdown_pct": "-0.10"
     },
     {
       "date_utc": "2026-12-27T14:48:07Z",
-      "index_value": "100.36",
-      "drawdown_pct": "-0.06"
+      "index_value": "100.35",
+      "drawdown_pct": "-0.05"
     },
     {
       "date_utc": "2026-12-27T14:53:07Z",
-      "index_value": "100.38",
+      "index_value": "100.36",
       "drawdown_pct": "-0.04"
     },
     {
       "date_utc": "2026-12-27T14:58:07Z",
-      "index_value": "100.30",
-      "drawdown_pct": "-0.12"
+      "index_value": "100.29",
+      "drawdown_pct": "-0.11"
     },
     {
       "date_utc": "2026-12-27T15:03:07Z",
-      "index_value": "100.29",
+      "index_value": "100.27",
       "drawdown_pct": "-0.13"
     },
     {
       "date_utc": "2026-12-27T15:08:07Z",
-      "index_value": "98.51",
+      "index_value": "98.49",
       "drawdown_pct": "-1.90"
     },
     {
       "date_utc": "2026-12-27T15:13:07Z",
-      "index_value": "98.50",
-      "drawdown_pct": "-1.91"
+      "index_value": "98.49",
+      "drawdown_pct": "-1.90"
     },
     {
       "date_utc": "2026-12-27T15:18:07Z",
-      "index_value": "98.52",
-      "drawdown_pct": "-1.89"
+      "index_value": "98.51",
+      "drawdown_pct": "-1.88"
     },
     {
       "date_utc": "2026-12-27T15:23:07Z",
-      "index_value": "98.55",
+      "index_value": "98.53",
       "drawdown_pct": "-1.86"
     },
     {
       "date_utc": "2026-12-27T15:28:07Z",
-      "index_value": "98.58",
+      "index_value": "98.56",
       "drawdown_pct": "-1.83"
     },
     {
       "date_utc": "2026-12-27T15:33:07Z",
-      "index_value": "98.58",
+      "index_value": "98.56",
       "drawdown_pct": "-1.83"
     },
     {
       "date_utc": "2026-12-27T15:38:07Z",
-      "index_value": "98.57",
-      "drawdown_pct": "-1.84"
+      "index_value": "98.56",
+      "drawdown_pct": "-1.83"
     },
     {
       "date_utc": "2026-12-27T15:43:07Z",
-      "index_value": "98.56",
+      "index_value": "98.54",
       "drawdown_pct": "-1.85"
     },
     {
       "date_utc": "2026-12-27T15:48:07Z",
-      "index_value": "98.57",
+      "index_value": "98.55",
       "drawdown_pct": "-1.84"
     },
     {
       "date_utc": "2026-12-27T15:53:07Z",
-      "index_value": "98.61",
-      "drawdown_pct": "-1.80"
+      "index_value": "98.60",
+      "drawdown_pct": "-1.79"
     },
     {
       "date_utc": "2026-12-27T15:58:07Z",
-      "index_value": "98.60",
-      "drawdown_pct": "-1.81"
+      "index_value": "98.59",
+      "drawdown_pct": "-1.80"
     },
     {
       "date_utc": "2026-12-27T16:03:09Z",
-      "index_value": "98.62",
+      "index_value": "98.60",
       "drawdown_pct": "-1.79"
     },
     {
       "date_utc": "2026-12-27T16:08:09Z",
-      "index_value": "98.60",
-      "drawdown_pct": "-1.81"
+      "index_value": "98.59",
+      "drawdown_pct": "-1.80"
     },
     {
       "date_utc": "2026-12-27T16:13:09Z",
-      "index_value": "98.64",
+      "index_value": "98.62",
       "drawdown_pct": "-1.77"
     },
     {
       "date_utc": "2026-12-27T16:18:09Z",
-      "index_value": "100.40",
-      "drawdown_pct": "-0.02"
+      "index_value": "100.39",
+      "drawdown_pct": "-0.01"
     },
     {
       "date_utc": "2026-12-27T16:23:09Z",
-      "index_value": "100.38",
+      "index_value": "100.36",
       "drawdown_pct": "-0.04"
     },
     {
       "date_utc": "2026-12-27T16:28:09Z",
-      "index_value": "100.32",
-      "drawdown_pct": "-0.10"
-    },
-    {
-      "date_utc": "2026-12-27T16:33:09Z",
-      "index_value": "100.32",
-      "drawdown_pct": "-0.10"
-    },
-    {
-      "date_utc": "2026-12-27T16:38:09Z",
-      "index_value": "100.33",
+      "index_value": "100.31",
       "drawdown_pct": "-0.09"
     },
     {
+      "date_utc": "2026-12-27T16:33:09Z",
+      "index_value": "100.31",
+      "drawdown_pct": "-0.09"
+    },
+    {
+      "date_utc": "2026-12-27T16:38:09Z",
+      "index_value": "100.32",
+      "drawdown_pct": "-0.08"
+    },
+    {
       "date_utc": "2026-12-27T16:43:09Z",
-      "index_value": "100.33",
+      "index_value": "100.31",
       "drawdown_pct": "-0.09"
     },
     {
       "date_utc": "2026-12-27T16:48:09Z",
-      "index_value": "100.32",
-      "drawdown_pct": "-0.10"
+      "index_value": "100.31",
+      "drawdown_pct": "-0.09"
     },
     {
       "date_utc": "2026-12-27T16:53:09Z",
-      "index_value": "100.33",
-      "drawdown_pct": "-0.09"
+      "index_value": "100.32",
+      "drawdown_pct": "-0.08"
     },
     {
       "date_utc": "2026-12-27T16:58:09Z",
-      "index_value": "100.35",
-      "drawdown_pct": "-0.07"
+      "index_value": "100.34",
+      "drawdown_pct": "-0.06"
     },
     {
       "date_utc": "2026-12-27T17:03:09Z",
-      "index_value": "100.33",
-      "drawdown_pct": "-0.09"
+      "index_value": "100.32",
+      "drawdown_pct": "-0.08"
     },
     {
       "date_utc": "2026-12-27T17:08:09Z",
-      "index_value": "100.35",
+      "index_value": "100.33",
       "drawdown_pct": "-0.07"
     },
     {
       "date_utc": "2026-12-27T17:13:09Z",
-      "index_value": "100.32",
-      "drawdown_pct": "-0.10"
+      "index_value": "100.31",
+      "drawdown_pct": "-0.09"
     },
     {
       "date_utc": "2026-12-27T17:18:09Z",
-      "index_value": "100.33",
+      "index_value": "100.31",
       "drawdown_pct": "-0.09"
     },
     {
       "date_utc": "2026-12-27T17:23:09Z",
-      "index_value": "100.34",
-      "drawdown_pct": "-0.08"
+      "index_value": "100.33",
+      "drawdown_pct": "-0.07"
     },
     {
       "date_utc": "2026-12-27T17:28:09Z",
-      "index_value": "100.36",
-      "drawdown_pct": "-0.06"
+      "index_value": "100.35",
+      "drawdown_pct": "-0.05"
     },
     {
       "date_utc": "2026-12-27T17:33:09Z",
-      "index_value": "100.37",
+      "index_value": "100.35",
       "drawdown_pct": "-0.05"
     },
     {
       "date_utc": "2026-12-27T17:38:09Z",
-      "index_value": "100.36",
+      "index_value": "100.34",
       "drawdown_pct": "-0.06"
     },
     {
       "date_utc": "2026-12-27T17:43:09Z",
-      "index_value": "100.37",
-      "drawdown_pct": "-0.05"
+      "index_value": "100.36",
+      "drawdown_pct": "-0.04"
     },
     {
       "date_utc": "2026-12-27T17:48:09Z",
-      "index_value": "100.37",
-      "drawdown_pct": "-0.05"
+      "index_value": "100.36",
+      "drawdown_pct": "-0.04"
     },
     {
       "date_utc": "2026-12-27T17:53:09Z",
-      "index_value": "100.43",
+      "index_value": "100.41",
       "drawdown_pct": "0"
     },
     {
       "date_utc": "2026-12-27T17:58:09Z",
-      "index_value": "100.43",
+      "index_value": "100.42",
       "drawdown_pct": "0"
     },
     {
       "date_utc": "2026-12-27T18:03:09Z",
-      "index_value": "100.56",
+      "index_value": "100.55",
       "drawdown_pct": "0"
     },
     {
       "date_utc": "2026-12-27T18:08:09Z",
-      "index_value": "100.54",
+      "index_value": "100.53",
       "drawdown_pct": "-0.02"
     },
     {
       "date_utc": "2026-12-27T18:13:09Z",
-      "index_value": "100.58",
+      "index_value": "100.56",
       "drawdown_pct": "0"
     },
     {
       "date_utc": "2026-12-27T18:18:09Z",
-      "index_value": "100.58",
+      "index_value": "100.57",
       "drawdown_pct": "0"
     },
     {
       "date_utc": "2026-12-27T18:23:09Z",
-      "index_value": "100.55",
-      "drawdown_pct": "-0.03"
+      "index_value": "100.53",
+      "drawdown_pct": "-0.04"
     },
     {
       "date_utc": "2026-12-27T18:28:09Z",
-      "index_value": "100.54",
-      "drawdown_pct": "-0.04"
+      "index_value": "100.52",
+      "drawdown_pct": "-0.05"
     },
     {
       "date_utc": "2026-12-27T18:33:09Z",
-      "index_value": "100.54",
-      "drawdown_pct": "-0.04"
+      "index_value": "100.52",
+      "drawdown_pct": "-0.05"
     },
     {
       "date_utc": "2026-12-27T18:38:09Z",
-      "index_value": "100.51",
+      "index_value": "100.50",
       "drawdown_pct": "-0.07"
     },
     {
       "date_utc": "2026-12-27T18:43:09Z",
-      "index_value": "100.51",
+      "index_value": "100.50",
       "drawdown_pct": "-0.07"
     },
     {
       "date_utc": "2026-12-27T18:48:09Z",
-      "index_value": "100.51",
-      "drawdown_pct": "-0.07"
+      "index_value": "100.49",
+      "drawdown_pct": "-0.08"
     },
     {
       "date_utc": "2026-12-27T18:53:09Z",
-      "index_value": "100.54",
-      "drawdown_pct": "-0.04"
+      "index_value": "100.52",
+      "drawdown_pct": "-0.05"
     },
     {
       "date_utc": "2026-12-27T18:58:09Z",
-      "index_value": "100.54",
-      "drawdown_pct": "-0.04"
+      "index_value": "100.52",
+      "drawdown_pct": "-0.05"
     },
     {
       "date_utc": "2026-12-27T19:03:09Z",
-      "index_value": "100.55",
-      "drawdown_pct": "-0.03"
+      "index_value": "100.53",
+      "drawdown_pct": "-0.04"
     },
     {
       "date_utc": "2026-12-27T19:08:09Z",
-      "index_value": "100.56",
+      "index_value": "100.55",
       "drawdown_pct": "-0.02"
     },
     {
       "date_utc": "2026-12-27T19:13:09Z",
-      "index_value": "100.55",
+      "index_value": "100.54",
       "drawdown_pct": "-0.03"
     },
     {
       "date_utc": "2026-12-27T19:18:09Z",
-      "index_value": "100.53",
-      "drawdown_pct": "-0.05"
+      "index_value": "100.51",
+      "drawdown_pct": "-0.06"
     },
     {
       "date_utc": "2026-12-27T19:23:09Z",
-      "index_value": "100.57",
-      "drawdown_pct": "-0.01"
+      "index_value": "100.55",
+      "drawdown_pct": "-0.02"
     },
     {
       "date_utc": "2026-12-27T19:28:09Z",
-      "index_value": "100.58",
+      "index_value": "100.57",
       "drawdown_pct": "0"
     },
     {
       "date_utc": "2026-12-27T19:33:09Z",
-      "index_value": "100.59",
+      "index_value": "100.58",
       "drawdown_pct": "0"
     },
     {
       "date_utc": "2026-12-27T19:38:09Z",
-      "index_value": "100.55",
-      "drawdown_pct": "-0.04"
+      "index_value": "100.53",
+      "drawdown_pct": "-0.05"
     },
     {
       "date_utc": "2026-12-27T19:43:09Z",
-      "index_value": "100.54",
+      "index_value": "100.53",
       "drawdown_pct": "-0.05"
     },
     {
       "date_utc": "2026-12-27T19:48:09Z",
-      "index_value": "100.56",
-      "drawdown_pct": "-0.03"
+      "index_value": "100.54",
+      "drawdown_pct": "-0.04"
     },
     {
       "date_utc": "2026-12-27T19:53:09Z",
-      "index_value": "100.56",
-      "drawdown_pct": "-0.03"
+      "index_value": "100.54",
+      "drawdown_pct": "-0.04"
     },
     {
       "date_utc": "2026-12-27T19:58:09Z",
-      "index_value": "100.55",
-      "drawdown_pct": "-0.04"
+      "index_value": "100.53",
+      "drawdown_pct": "-0.05"
+    },
+    {
+      "date_utc": "2026-12-27T20:03:09Z",
+      "index_value": "100.47",
+      "drawdown_pct": "-0.11"
+    },
+    {
+      "date_utc": "2026-12-27T20:08:09Z",
+      "index_value": "100.48",
+      "drawdown_pct": "-0.10"
+    },
+    {
+      "date_utc": "2026-12-27T20:13:09Z",
+      "index_value": "100.47",
+      "drawdown_pct": "-0.11"
     }
   ],
   "sleeves": [
@@ -917,23 +917,8 @@
       "cumulative_return_pct": "0",
       "current_drawdown_pct": "0",
       "max_drawdown_pct": "-2.76",
-      "weight_pct": "64.26",
+      "weight_pct": "64.30",
       "curve": [
-        {
-          "date_utc": "2026-12-27T04:52:17Z",
-          "index_value": "100",
-          "drawdown_pct": "0"
-        },
-        {
-          "date_utc": "2026-12-27T04:57:17Z",
-          "index_value": "100",
-          "drawdown_pct": "0"
-        },
-        {
-          "date_utc": "2026-12-27T05:02:17Z",
-          "index_value": "100",
-          "drawdown_pct": "0"
-        },
         {
           "date_utc": "2026-12-27T05:07:17Z",
           "index_value": "100",
@@ -1816,6 +1801,21 @@
         },
         {
           "date_utc": "2026-12-27T19:58:09Z",
+          "index_value": "100",
+          "drawdown_pct": "0"
+        },
+        {
+          "date_utc": "2026-12-27T20:03:09Z",
+          "index_value": "100",
+          "drawdown_pct": "0"
+        },
+        {
+          "date_utc": "2026-12-27T20:08:09Z",
+          "index_value": "100",
+          "drawdown_pct": "0"
+        },
+        {
+          "date_utc": "2026-12-27T20:13:09Z",
           "index_value": "100",
           "drawdown_pct": "0"
         }
@@ -1824,1820 +1824,1820 @@
     {
       "sleeve": "binance_futures",
       "label_ko": "Binance 선물",
-      "cumulative_return_pct": "1.43",
-      "current_drawdown_pct": "-0.12",
+      "cumulative_return_pct": "1.25",
+      "current_drawdown_pct": "-0.26",
       "max_drawdown_pct": "-1.17",
-      "weight_pct": "26.04",
+      "weight_pct": "26.02",
       "curve": [
         {
-          "date_utc": "2026-12-27T04:57:17Z",
+          "date_utc": "2026-12-27T05:12:17Z",
           "index_value": "100",
           "drawdown_pct": "0"
         },
         {
-          "date_utc": "2026-12-27T05:02:17Z",
-          "index_value": "100.07",
-          "drawdown_pct": "0"
-        },
-        {
-          "date_utc": "2026-12-27T05:07:17Z",
-          "index_value": "100.05",
-          "drawdown_pct": "-0.02"
-        },
-        {
-          "date_utc": "2026-12-27T05:12:17Z",
-          "index_value": "100.03",
+          "date_utc": "2026-12-27T05:17:17Z",
+          "index_value": "99.96",
           "drawdown_pct": "-0.04"
         },
         {
-          "date_utc": "2026-12-27T05:17:17Z",
-          "index_value": "99.99",
-          "drawdown_pct": "-0.08"
-        },
-        {
           "date_utc": "2026-12-27T05:22:17Z",
-          "index_value": "100.02",
-          "drawdown_pct": "-0.05"
+          "index_value": "99.98",
+          "drawdown_pct": "-0.02"
         },
         {
           "date_utc": "2026-12-27T05:27:17Z",
-          "index_value": "100.02",
-          "drawdown_pct": "-0.05"
+          "index_value": "99.98",
+          "drawdown_pct": "-0.02"
         },
         {
           "date_utc": "2026-12-27T05:32:17Z",
-          "index_value": "100.09",
+          "index_value": "100.06",
           "drawdown_pct": "0"
         },
         {
           "date_utc": "2026-12-27T05:37:17Z",
-          "index_value": "100.09",
-          "drawdown_pct": "0"
+          "index_value": "100.05",
+          "drawdown_pct": "-0.01"
         },
         {
           "date_utc": "2026-12-27T05:42:17Z",
-          "index_value": "100.11",
+          "index_value": "100.07",
           "drawdown_pct": "0"
         },
         {
           "date_utc": "2026-12-27T05:47:17Z",
-          "index_value": "100.07",
+          "index_value": "100.03",
           "drawdown_pct": "-0.04"
         },
         {
           "date_utc": "2026-12-27T05:52:17Z",
-          "index_value": "100.04",
-          "drawdown_pct": "-0.07"
-        },
-        {
-          "date_utc": "2026-12-27T05:57:17Z",
-          "index_value": "100.05",
+          "index_value": "100.01",
           "drawdown_pct": "-0.06"
         },
         {
+          "date_utc": "2026-12-27T05:57:17Z",
+          "index_value": "100.02",
+          "drawdown_pct": "-0.05"
+        },
+        {
           "date_utc": "2026-12-27T06:02:17Z",
-          "index_value": "100.05",
+          "index_value": "100.01",
           "drawdown_pct": "-0.06"
         },
         {
           "date_utc": "2026-12-27T06:07:17Z",
-          "index_value": "100.05",
-          "drawdown_pct": "-0.06"
+          "index_value": "100.02",
+          "drawdown_pct": "-0.05"
         },
         {
           "date_utc": "2026-12-27T06:12:17Z",
-          "index_value": "99.95",
-          "drawdown_pct": "-0.16"
+          "index_value": "99.92",
+          "drawdown_pct": "-0.15"
         },
         {
           "date_utc": "2026-12-27T06:17:17Z",
-          "index_value": "100.05",
+          "index_value": "100.01",
           "drawdown_pct": "-0.06"
         },
         {
           "date_utc": "2026-12-27T06:22:17Z",
-          "index_value": "100.00",
+          "index_value": "99.96",
           "drawdown_pct": "-0.11"
         },
         {
           "date_utc": "2026-12-27T06:27:17Z",
-          "index_value": "100.07",
-          "drawdown_pct": "-0.04"
+          "index_value": "100.04",
+          "drawdown_pct": "-0.03"
         },
         {
           "date_utc": "2026-12-27T06:32:17Z",
-          "index_value": "100.09",
+          "index_value": "100.05",
           "drawdown_pct": "-0.02"
         },
         {
           "date_utc": "2026-12-27T06:37:17Z",
-          "index_value": "100.19",
+          "index_value": "100.16",
           "drawdown_pct": "0"
         },
         {
           "date_utc": "2026-12-27T06:42:17Z",
-          "index_value": "100.18",
+          "index_value": "100.15",
           "drawdown_pct": "-0.01"
         },
         {
           "date_utc": "2026-12-27T06:47:17Z",
-          "index_value": "100.21",
+          "index_value": "100.17",
           "drawdown_pct": "0"
         },
         {
           "date_utc": "2026-12-27T06:52:17Z",
-          "index_value": "100.22",
+          "index_value": "100.19",
           "drawdown_pct": "0"
         },
         {
           "date_utc": "2026-12-27T06:57:17Z",
-          "index_value": "100.20",
+          "index_value": "100.17",
           "drawdown_pct": "-0.02"
         },
         {
           "date_utc": "2026-12-27T07:02:17Z",
-          "index_value": "100.35",
+          "index_value": "100.31",
           "drawdown_pct": "0"
         },
         {
           "date_utc": "2026-12-27T07:07:17Z",
-          "index_value": "100.38",
+          "index_value": "100.34",
           "drawdown_pct": "0"
         },
         {
           "date_utc": "2026-12-27T07:12:17Z",
-          "index_value": "100.34",
-          "drawdown_pct": "-0.04"
+          "index_value": "100.31",
+          "drawdown_pct": "-0.03"
         },
         {
           "date_utc": "2026-12-27T07:17:17Z",
-          "index_value": "100.36",
-          "drawdown_pct": "-0.02"
+          "index_value": "100.33",
+          "drawdown_pct": "-0.01"
         },
         {
           "date_utc": "2026-12-27T07:22:17Z",
-          "index_value": "100.41",
+          "index_value": "100.38",
           "drawdown_pct": "0"
         },
         {
           "date_utc": "2026-12-27T07:27:17Z",
-          "index_value": "100.40",
-          "drawdown_pct": "-0.01"
+          "index_value": "100.36",
+          "drawdown_pct": "-0.02"
         },
         {
           "date_utc": "2026-12-27T07:32:17Z",
-          "index_value": "100.36",
-          "drawdown_pct": "-0.05"
+          "index_value": "100.32",
+          "drawdown_pct": "-0.06"
         },
         {
           "date_utc": "2026-12-27T07:37:17Z",
-          "index_value": "100.74",
+          "index_value": "100.70",
           "drawdown_pct": "0"
         },
         {
           "date_utc": "2026-12-27T07:42:17Z",
-          "index_value": "100.69",
-          "drawdown_pct": "-0.05"
+          "index_value": "100.66",
+          "drawdown_pct": "-0.04"
         },
         {
           "date_utc": "2026-12-27T07:47:17Z",
-          "index_value": "100.61",
+          "index_value": "100.57",
           "drawdown_pct": "-0.13"
         },
         {
           "date_utc": "2026-12-27T07:52:17Z",
-          "index_value": "100.60",
-          "drawdown_pct": "-0.14"
+          "index_value": "100.57",
+          "drawdown_pct": "-0.13"
         },
         {
           "date_utc": "2026-12-27T07:57:17Z",
-          "index_value": "100.65",
+          "index_value": "100.61",
           "drawdown_pct": "-0.09"
         },
         {
           "date_utc": "2026-12-27T08:02:17Z",
-          "index_value": "100.61",
-          "drawdown_pct": "-0.13"
+          "index_value": "100.58",
+          "drawdown_pct": "-0.12"
         },
         {
           "date_utc": "2026-12-27T08:07:17Z",
-          "index_value": "100.58",
-          "drawdown_pct": "-0.16"
+          "index_value": "100.55",
+          "drawdown_pct": "-0.15"
         },
         {
           "date_utc": "2026-12-27T08:12:17Z",
-          "index_value": "100.66",
-          "drawdown_pct": "-0.08"
+          "index_value": "100.63",
+          "drawdown_pct": "-0.07"
         },
         {
           "date_utc": "2026-12-27T08:17:17Z",
-          "index_value": "100.69",
+          "index_value": "100.65",
           "drawdown_pct": "-0.05"
         },
         {
           "date_utc": "2026-12-27T08:22:17Z",
-          "index_value": "100.76",
+          "index_value": "100.72",
           "drawdown_pct": "0"
         },
         {
           "date_utc": "2026-12-27T08:27:17Z",
-          "index_value": "100.94",
+          "index_value": "100.90",
           "drawdown_pct": "0"
         },
         {
           "date_utc": "2026-12-27T08:32:17Z",
-          "index_value": "100.93",
-          "drawdown_pct": "-0.01"
+          "index_value": "100.90",
+          "drawdown_pct": "0"
         },
         {
           "date_utc": "2026-12-27T08:37:17Z",
-          "index_value": "100.86",
-          "drawdown_pct": "-0.08"
+          "index_value": "100.83",
+          "drawdown_pct": "-0.07"
         },
         {
           "date_utc": "2026-12-27T08:42:17Z",
-          "index_value": "100.99",
+          "index_value": "100.95",
           "drawdown_pct": "0"
         },
         {
           "date_utc": "2026-12-27T08:47:17Z",
-          "index_value": "100.95",
+          "index_value": "100.91",
           "drawdown_pct": "-0.04"
         },
         {
           "date_utc": "2026-12-27T08:52:17Z",
-          "index_value": "101.09",
+          "index_value": "101.05",
           "drawdown_pct": "0"
         },
         {
           "date_utc": "2026-12-27T08:57:17Z",
-          "index_value": "101.04",
-          "drawdown_pct": "-0.05"
+          "index_value": "101.01",
+          "drawdown_pct": "-0.04"
         },
         {
           "date_utc": "2026-12-27T09:02:17Z",
-          "index_value": "100.95",
-          "drawdown_pct": "-0.14"
+          "index_value": "100.92",
+          "drawdown_pct": "-0.13"
         },
         {
           "date_utc": "2026-12-27T09:12:15Z",
-          "index_value": "100.93",
-          "drawdown_pct": "-0.16"
+          "index_value": "100.90",
+          "drawdown_pct": "-0.15"
         },
         {
           "date_utc": "2026-12-27T09:17:15Z",
-          "index_value": "100.95",
+          "index_value": "100.91",
           "drawdown_pct": "-0.14"
         },
         {
           "date_utc": "2026-12-27T09:22:15Z",
-          "index_value": "100.99",
-          "drawdown_pct": "-0.10"
+          "index_value": "100.96",
+          "drawdown_pct": "-0.09"
         },
         {
           "date_utc": "2026-12-27T09:27:15Z",
-          "index_value": "101.03",
+          "index_value": "100.99",
           "drawdown_pct": "-0.06"
         },
         {
           "date_utc": "2026-12-27T09:32:15Z",
-          "index_value": "100.88",
-          "drawdown_pct": "-0.21"
+          "index_value": "100.85",
+          "drawdown_pct": "-0.20"
         },
         {
           "date_utc": "2026-12-27T09:37:15Z",
-          "index_value": "100.79",
+          "index_value": "100.75",
           "drawdown_pct": "-0.30"
         },
         {
           "date_utc": "2026-12-27T09:42:15Z",
-          "index_value": "100.91",
-          "drawdown_pct": "-0.18"
+          "index_value": "100.88",
+          "drawdown_pct": "-0.17"
         },
         {
           "date_utc": "2026-12-27T09:47:15Z",
-          "index_value": "100.93",
-          "drawdown_pct": "-0.16"
+          "index_value": "100.90",
+          "drawdown_pct": "-0.15"
         },
         {
           "date_utc": "2026-12-27T09:52:15Z",
-          "index_value": "100.82",
+          "index_value": "100.78",
           "drawdown_pct": "-0.27"
         },
         {
           "date_utc": "2026-12-27T09:57:15Z",
-          "index_value": "100.79",
-          "drawdown_pct": "-0.30"
+          "index_value": "100.76",
+          "drawdown_pct": "-0.29"
         },
         {
           "date_utc": "2026-12-27T10:02:15Z",
-          "index_value": "100.76",
-          "drawdown_pct": "-0.33"
+          "index_value": "100.73",
+          "drawdown_pct": "-0.32"
         },
         {
           "date_utc": "2026-12-27T10:07:15Z",
-          "index_value": "100.59",
-          "drawdown_pct": "-0.49"
+          "index_value": "100.56",
+          "drawdown_pct": "-0.48"
         },
         {
           "date_utc": "2026-12-27T10:12:15Z",
-          "index_value": "100.63",
-          "drawdown_pct": "-0.46"
+          "index_value": "100.60",
+          "drawdown_pct": "-0.45"
         },
         {
           "date_utc": "2026-12-27T10:17:15Z",
-          "index_value": "100.77",
+          "index_value": "100.73",
           "drawdown_pct": "-0.32"
         },
         {
           "date_utc": "2026-12-27T10:22:35Z",
-          "index_value": "100.76",
+          "index_value": "100.72",
           "drawdown_pct": "-0.33"
         },
         {
           "date_utc": "2026-12-27T10:27:35Z",
-          "index_value": "100.79",
+          "index_value": "100.75",
           "drawdown_pct": "-0.30"
         },
         {
           "date_utc": "2026-12-27T10:32:35Z",
-          "index_value": "100.78",
+          "index_value": "100.74",
           "drawdown_pct": "-0.31"
         },
         {
           "date_utc": "2026-12-27T10:37:35Z",
-          "index_value": "100.80",
-          "drawdown_pct": "-0.29"
+          "index_value": "100.77",
+          "drawdown_pct": "-0.28"
         },
         {
           "date_utc": "2026-12-27T10:42:35Z",
-          "index_value": "100.71",
-          "drawdown_pct": "-0.38"
+          "index_value": "100.68",
+          "drawdown_pct": "-0.37"
         },
         {
           "date_utc": "2026-12-27T10:47:35Z",
-          "index_value": "100.65",
+          "index_value": "100.61",
           "drawdown_pct": "-0.44"
         },
         {
           "date_utc": "2026-12-27T10:52:35Z",
-          "index_value": "100.73",
+          "index_value": "100.69",
           "drawdown_pct": "-0.36"
         },
         {
           "date_utc": "2026-12-27T10:57:35Z",
-          "index_value": "100.75",
+          "index_value": "100.71",
           "drawdown_pct": "-0.34"
         },
         {
           "date_utc": "2026-12-27T11:02:35Z",
-          "index_value": "100.75",
-          "drawdown_pct": "-0.34"
+          "index_value": "100.72",
+          "drawdown_pct": "-0.33"
         },
         {
           "date_utc": "2026-12-27T11:07:35Z",
-          "index_value": "100.86",
-          "drawdown_pct": "-0.23"
+          "index_value": "100.83",
+          "drawdown_pct": "-0.22"
         },
         {
           "date_utc": "2026-12-27T11:12:35Z",
-          "index_value": "100.72",
-          "drawdown_pct": "-0.37"
+          "index_value": "100.69",
+          "drawdown_pct": "-0.36"
         },
         {
           "date_utc": "2026-12-27T11:17:35Z",
-          "index_value": "100.78",
-          "drawdown_pct": "-0.31"
+          "index_value": "100.75",
+          "drawdown_pct": "-0.30"
         },
         {
           "date_utc": "2026-12-27T11:22:35Z",
-          "index_value": "100.77",
+          "index_value": "100.73",
           "drawdown_pct": "-0.32"
         },
         {
           "date_utc": "2026-12-27T11:27:35Z",
-          "index_value": "100.70",
+          "index_value": "100.66",
           "drawdown_pct": "-0.39"
         },
         {
           "date_utc": "2026-12-27T11:32:35Z",
-          "index_value": "100.69",
-          "drawdown_pct": "-0.40"
+          "index_value": "100.66",
+          "drawdown_pct": "-0.39"
         },
         {
           "date_utc": "2026-12-27T11:37:35Z",
-          "index_value": "100.66",
+          "index_value": "100.62",
           "drawdown_pct": "-0.43"
         },
         {
           "date_utc": "2026-12-27T11:42:35Z",
-          "index_value": "100.70",
-          "drawdown_pct": "-0.39"
+          "index_value": "100.67",
+          "drawdown_pct": "-0.38"
         },
         {
           "date_utc": "2026-12-27T11:47:35Z",
-          "index_value": "100.81",
+          "index_value": "100.77",
           "drawdown_pct": "-0.28"
         },
         {
           "date_utc": "2026-12-27T11:52:35Z",
-          "index_value": "100.90",
+          "index_value": "100.86",
           "drawdown_pct": "-0.19"
         },
         {
           "date_utc": "2026-12-27T11:57:35Z",
-          "index_value": "101.04",
+          "index_value": "101.00",
           "drawdown_pct": "-0.05"
         },
         {
           "date_utc": "2026-12-27T12:02:35Z",
-          "index_value": "101.00",
-          "drawdown_pct": "-0.09"
+          "index_value": "100.97",
+          "drawdown_pct": "-0.08"
         },
         {
           "date_utc": "2026-12-27T12:07:35Z",
-          "index_value": "100.93",
+          "index_value": "100.89",
           "drawdown_pct": "-0.16"
         },
         {
           "date_utc": "2026-12-27T12:12:35Z",
-          "index_value": "101.04",
-          "drawdown_pct": "-0.05"
+          "index_value": "101.01",
+          "drawdown_pct": "-0.04"
         },
         {
           "date_utc": "2026-12-27T12:17:35Z",
-          "index_value": "100.90",
-          "drawdown_pct": "-0.19"
+          "index_value": "100.87",
+          "drawdown_pct": "-0.18"
         },
         {
           "date_utc": "2026-12-27T12:22:35Z",
-          "index_value": "100.72",
-          "drawdown_pct": "-0.37"
+          "index_value": "100.69",
+          "drawdown_pct": "-0.36"
         },
         {
           "date_utc": "2026-12-27T12:27:35Z",
-          "index_value": "100.68",
+          "index_value": "100.64",
           "drawdown_pct": "-0.41"
         },
         {
           "date_utc": "2026-12-27T12:32:35Z",
-          "index_value": "100.66",
+          "index_value": "100.62",
           "drawdown_pct": "-0.43"
         },
         {
           "date_utc": "2026-12-27T12:37:35Z",
-          "index_value": "100.72",
+          "index_value": "100.68",
           "drawdown_pct": "-0.37"
         },
         {
           "date_utc": "2026-12-27T12:42:35Z",
-          "index_value": "100.72",
-          "drawdown_pct": "-0.37"
+          "index_value": "100.69",
+          "drawdown_pct": "-0.36"
         },
         {
           "date_utc": "2026-12-27T12:47:35Z",
-          "index_value": "100.74",
-          "drawdown_pct": "-0.35"
-        },
-        {
-          "date_utc": "2026-12-27T12:52:35Z",
-          "index_value": "100.75",
+          "index_value": "100.71",
           "drawdown_pct": "-0.34"
         },
         {
+          "date_utc": "2026-12-27T12:52:35Z",
+          "index_value": "100.72",
+          "drawdown_pct": "-0.33"
+        },
+        {
           "date_utc": "2026-12-27T12:57:35Z",
-          "index_value": "100.71",
-          "drawdown_pct": "-0.38"
+          "index_value": "100.68",
+          "drawdown_pct": "-0.37"
         },
         {
           "date_utc": "2026-12-27T13:02:35Z",
-          "index_value": "100.75",
+          "index_value": "100.71",
           "drawdown_pct": "-0.34"
         },
         {
           "date_utc": "2026-12-27T13:07:35Z",
-          "index_value": "100.80",
-          "drawdown_pct": "-0.29"
+          "index_value": "100.77",
+          "drawdown_pct": "-0.28"
         },
         {
           "date_utc": "2026-12-27T13:12:35Z",
-          "index_value": "100.80",
-          "drawdown_pct": "-0.29"
+          "index_value": "100.77",
+          "drawdown_pct": "-0.28"
         },
         {
           "date_utc": "2026-12-27T13:17:35Z",
-          "index_value": "100.81",
+          "index_value": "100.77",
           "drawdown_pct": "-0.28"
         },
         {
           "date_utc": "2026-12-27T13:22:35Z",
-          "index_value": "100.77",
-          "drawdown_pct": "-0.32"
+          "index_value": "100.74",
+          "drawdown_pct": "-0.31"
         },
         {
           "date_utc": "2026-12-27T13:27:35Z",
-          "index_value": "100.84",
-          "drawdown_pct": "-0.25"
+          "index_value": "100.81",
+          "drawdown_pct": "-0.24"
         },
         {
           "date_utc": "2026-12-27T13:32:35Z",
-          "index_value": "100.74",
+          "index_value": "100.70",
           "drawdown_pct": "-0.35"
         },
         {
           "date_utc": "2026-12-27T13:37:35Z",
-          "index_value": "99.91",
+          "index_value": "99.87",
           "drawdown_pct": "-1.17"
         },
         {
           "date_utc": "2026-12-27T13:42:35Z",
-          "index_value": "100.04",
-          "drawdown_pct": "-1.04"
+          "index_value": "100.01",
+          "drawdown_pct": "-1.03"
         },
         {
           "date_utc": "2026-12-27T13:47:35Z",
-          "index_value": "100.08",
+          "index_value": "100.04",
           "drawdown_pct": "-1.00"
         },
         {
           "date_utc": "2026-12-27T13:52:35Z",
-          "index_value": "100.18",
+          "index_value": "100.14",
           "drawdown_pct": "-0.90"
         },
         {
           "date_utc": "2026-12-27T13:57:35Z",
-          "index_value": "100.47",
+          "index_value": "100.43",
           "drawdown_pct": "-0.61"
         },
         {
           "date_utc": "2026-12-27T14:02:35Z",
-          "index_value": "100.47",
-          "drawdown_pct": "-0.61"
+          "index_value": "100.44",
+          "drawdown_pct": "-0.60"
         },
         {
           "date_utc": "2026-12-27T14:07:35Z",
-          "index_value": "100.50",
-          "drawdown_pct": "-0.58"
+          "index_value": "100.47",
+          "drawdown_pct": "-0.57"
         },
         {
           "date_utc": "2026-12-27T14:12:35Z",
-          "index_value": "100.77",
+          "index_value": "100.73",
           "drawdown_pct": "-0.32"
         },
         {
           "date_utc": "2026-12-27T14:17:35Z",
-          "index_value": "100.65",
+          "index_value": "100.61",
           "drawdown_pct": "-0.44"
         },
         {
           "date_utc": "2026-12-27T14:23:09Z",
-          "index_value": "100.65",
-          "drawdown_pct": "-0.44"
+          "index_value": "100.62",
+          "drawdown_pct": "-0.43"
         },
         {
           "date_utc": "2026-12-27T14:28:09Z",
-          "index_value": "100.80",
+          "index_value": "100.76",
           "drawdown_pct": "-0.29"
         },
         {
           "date_utc": "2026-12-27T14:33:09Z",
-          "index_value": "100.90",
+          "index_value": "100.86",
           "drawdown_pct": "-0.19"
         },
         {
           "date_utc": "2026-12-27T14:38:09Z",
-          "index_value": "100.93",
+          "index_value": "100.89",
           "drawdown_pct": "-0.16"
         },
         {
           "date_utc": "2026-12-27T14:43:07Z",
-          "index_value": "100.80",
-          "drawdown_pct": "-0.29"
+          "index_value": "100.77",
+          "drawdown_pct": "-0.28"
         },
         {
           "date_utc": "2026-12-27T14:48:07Z",
-          "index_value": "100.94",
+          "index_value": "100.90",
           "drawdown_pct": "-0.15"
         },
         {
           "date_utc": "2026-12-27T14:53:07Z",
-          "index_value": "100.98",
+          "index_value": "100.94",
           "drawdown_pct": "-0.11"
         },
         {
           "date_utc": "2026-12-27T14:58:07Z",
-          "index_value": "100.78",
-          "drawdown_pct": "-0.31"
+          "index_value": "100.75",
+          "drawdown_pct": "-0.30"
         },
         {
           "date_utc": "2026-12-27T15:03:07Z",
-          "index_value": "100.74",
-          "drawdown_pct": "-0.35"
+          "index_value": "100.71",
+          "drawdown_pct": "-0.34"
         },
         {
           "date_utc": "2026-12-27T15:08:07Z",
-          "index_value": "100.71",
+          "index_value": "100.67",
           "drawdown_pct": "-0.38"
         },
         {
           "date_utc": "2026-12-27T15:13:07Z",
-          "index_value": "100.71",
+          "index_value": "100.67",
           "drawdown_pct": "-0.38"
         },
         {
           "date_utc": "2026-12-27T15:18:07Z",
-          "index_value": "100.76",
+          "index_value": "100.72",
           "drawdown_pct": "-0.33"
         },
         {
           "date_utc": "2026-12-27T15:23:07Z",
-          "index_value": "100.81",
-          "drawdown_pct": "-0.28"
+          "index_value": "100.78",
+          "drawdown_pct": "-0.27"
         },
         {
           "date_utc": "2026-12-27T15:28:07Z",
-          "index_value": "100.88",
-          "drawdown_pct": "-0.21"
+          "index_value": "100.85",
+          "drawdown_pct": "-0.20"
         },
         {
           "date_utc": "2026-12-27T15:33:07Z",
-          "index_value": "100.90",
+          "index_value": "100.86",
           "drawdown_pct": "-0.19"
         },
         {
           "date_utc": "2026-12-27T15:38:07Z",
-          "index_value": "100.87",
-          "drawdown_pct": "-0.22"
+          "index_value": "100.84",
+          "drawdown_pct": "-0.21"
         },
         {
           "date_utc": "2026-12-27T15:43:07Z",
-          "index_value": "100.83",
+          "index_value": "100.79",
           "drawdown_pct": "-0.26"
         },
         {
           "date_utc": "2026-12-27T15:48:07Z",
-          "index_value": "100.88",
+          "index_value": "100.84",
           "drawdown_pct": "-0.21"
         },
         {
           "date_utc": "2026-12-27T15:53:07Z",
-          "index_value": "101.01",
+          "index_value": "100.97",
           "drawdown_pct": "-0.08"
         },
         {
           "date_utc": "2026-12-27T15:58:07Z",
-          "index_value": "100.98",
+          "index_value": "100.94",
           "drawdown_pct": "-0.11"
         },
         {
           "date_utc": "2026-12-27T16:03:09Z",
-          "index_value": "101.02",
+          "index_value": "100.98",
           "drawdown_pct": "-0.07"
         },
         {
           "date_utc": "2026-12-27T16:08:09Z",
-          "index_value": "100.96",
-          "drawdown_pct": "-0.13"
+          "index_value": "100.93",
+          "drawdown_pct": "-0.12"
         },
         {
           "date_utc": "2026-12-27T16:13:09Z",
-          "index_value": "101.06",
+          "index_value": "101.02",
           "drawdown_pct": "-0.03"
         },
         {
           "date_utc": "2026-12-27T16:18:09Z",
-          "index_value": "101.04",
-          "drawdown_pct": "-0.05"
+          "index_value": "101.01",
+          "drawdown_pct": "-0.04"
         },
         {
           "date_utc": "2026-12-27T16:23:09Z",
-          "index_value": "100.97",
-          "drawdown_pct": "-0.12"
+          "index_value": "100.94",
+          "drawdown_pct": "-0.11"
         },
         {
           "date_utc": "2026-12-27T16:28:09Z",
-          "index_value": "100.83",
-          "drawdown_pct": "-0.26"
+          "index_value": "100.80",
+          "drawdown_pct": "-0.25"
         },
         {
           "date_utc": "2026-12-27T16:33:09Z",
-          "index_value": "100.82",
+          "index_value": "100.78",
           "drawdown_pct": "-0.27"
         },
         {
           "date_utc": "2026-12-27T16:38:09Z",
-          "index_value": "100.84",
+          "index_value": "100.80",
           "drawdown_pct": "-0.25"
         },
         {
           "date_utc": "2026-12-27T16:43:09Z",
-          "index_value": "100.83",
+          "index_value": "100.79",
           "drawdown_pct": "-0.26"
         },
         {
           "date_utc": "2026-12-27T16:48:09Z",
-          "index_value": "100.81",
-          "drawdown_pct": "-0.28"
+          "index_value": "100.78",
+          "drawdown_pct": "-0.27"
         },
         {
           "date_utc": "2026-12-27T16:53:09Z",
-          "index_value": "100.84",
+          "index_value": "100.80",
           "drawdown_pct": "-0.25"
         },
         {
           "date_utc": "2026-12-27T16:58:09Z",
-          "index_value": "100.89",
+          "index_value": "100.85",
           "drawdown_pct": "-0.20"
         },
         {
           "date_utc": "2026-12-27T17:03:09Z",
-          "index_value": "100.84",
+          "index_value": "100.80",
           "drawdown_pct": "-0.25"
         },
         {
           "date_utc": "2026-12-27T17:08:09Z",
-          "index_value": "100.87",
-          "drawdown_pct": "-0.22"
+          "index_value": "100.84",
+          "drawdown_pct": "-0.21"
         },
         {
           "date_utc": "2026-12-27T17:13:09Z",
-          "index_value": "100.83",
-          "drawdown_pct": "-0.26"
+          "index_value": "100.80",
+          "drawdown_pct": "-0.25"
         },
         {
           "date_utc": "2026-12-27T17:18:09Z",
-          "index_value": "100.83",
-          "drawdown_pct": "-0.26"
+          "index_value": "100.80",
+          "drawdown_pct": "-0.25"
         },
         {
           "date_utc": "2026-12-27T17:23:09Z",
-          "index_value": "100.87",
-          "drawdown_pct": "-0.22"
+          "index_value": "100.84",
+          "drawdown_pct": "-0.21"
         },
         {
           "date_utc": "2026-12-27T17:28:09Z",
-          "index_value": "100.94",
-          "drawdown_pct": "-0.15"
+          "index_value": "100.91",
+          "drawdown_pct": "-0.14"
         },
         {
           "date_utc": "2026-12-27T17:33:09Z",
-          "index_value": "100.96",
+          "index_value": "100.92",
           "drawdown_pct": "-0.13"
         },
         {
           "date_utc": "2026-12-27T17:38:09Z",
-          "index_value": "100.93",
+          "index_value": "100.89",
           "drawdown_pct": "-0.16"
         },
         {
           "date_utc": "2026-12-27T17:43:09Z",
-          "index_value": "100.97",
-          "drawdown_pct": "-0.12"
+          "index_value": "100.94",
+          "drawdown_pct": "-0.11"
         },
         {
           "date_utc": "2026-12-27T17:48:09Z",
-          "index_value": "100.97",
+          "index_value": "100.93",
           "drawdown_pct": "-0.12"
         },
         {
           "date_utc": "2026-12-27T17:53:09Z",
-          "index_value": "101.13",
+          "index_value": "101.09",
           "drawdown_pct": "0"
         },
         {
           "date_utc": "2026-12-27T17:58:09Z",
-          "index_value": "101.12",
-          "drawdown_pct": "-0.01"
+          "index_value": "101.09",
+          "drawdown_pct": "0"
         },
         {
           "date_utc": "2026-12-27T18:03:09Z",
-          "index_value": "101.49",
+          "index_value": "101.46",
           "drawdown_pct": "0"
         },
         {
           "date_utc": "2026-12-27T18:08:09Z",
-          "index_value": "101.42",
+          "index_value": "101.39",
           "drawdown_pct": "-0.07"
         },
         {
           "date_utc": "2026-12-27T18:13:09Z",
-          "index_value": "101.52",
+          "index_value": "101.49",
           "drawdown_pct": "0"
         },
         {
           "date_utc": "2026-12-27T18:18:09Z",
-          "index_value": "101.51",
-          "drawdown_pct": "-0.01"
+          "index_value": "101.47",
+          "drawdown_pct": "-0.02"
         },
         {
           "date_utc": "2026-12-27T18:23:09Z",
-          "index_value": "101.40",
-          "drawdown_pct": "-0.12"
-        },
-        {
-          "date_utc": "2026-12-27T18:28:09Z",
-          "index_value": "101.39",
+          "index_value": "101.36",
           "drawdown_pct": "-0.13"
         },
         {
+          "date_utc": "2026-12-27T18:28:09Z",
+          "index_value": "101.35",
+          "drawdown_pct": "-0.14"
+        },
+        {
           "date_utc": "2026-12-27T18:33:09Z",
-          "index_value": "101.40",
-          "drawdown_pct": "-0.12"
+          "index_value": "101.36",
+          "drawdown_pct": "-0.13"
         },
         {
           "date_utc": "2026-12-27T18:38:09Z",
-          "index_value": "101.33",
+          "index_value": "101.30",
           "drawdown_pct": "-0.19"
         },
         {
           "date_utc": "2026-12-27T18:43:09Z",
-          "index_value": "101.34",
+          "index_value": "101.31",
           "drawdown_pct": "-0.18"
         },
         {
           "date_utc": "2026-12-27T18:48:09Z",
-          "index_value": "101.31",
-          "drawdown_pct": "-0.21"
+          "index_value": "101.27",
+          "drawdown_pct": "-0.22"
         },
         {
           "date_utc": "2026-12-27T18:53:09Z",
-          "index_value": "101.41",
-          "drawdown_pct": "-0.11"
+          "index_value": "101.37",
+          "drawdown_pct": "-0.12"
         },
         {
           "date_utc": "2026-12-27T18:58:09Z",
-          "index_value": "101.41",
-          "drawdown_pct": "-0.11"
+          "index_value": "101.37",
+          "drawdown_pct": "-0.12"
         },
         {
           "date_utc": "2026-12-27T19:03:09Z",
-          "index_value": "101.44",
+          "index_value": "101.41",
           "drawdown_pct": "-0.08"
         },
         {
           "date_utc": "2026-12-27T19:08:09Z",
-          "index_value": "101.49",
-          "drawdown_pct": "-0.03"
+          "index_value": "101.45",
+          "drawdown_pct": "-0.04"
         },
         {
           "date_utc": "2026-12-27T19:13:09Z",
-          "index_value": "101.45",
+          "index_value": "101.42",
           "drawdown_pct": "-0.07"
         },
         {
           "date_utc": "2026-12-27T19:18:09Z",
-          "index_value": "101.39",
+          "index_value": "101.36",
           "drawdown_pct": "-0.13"
         },
         {
           "date_utc": "2026-12-27T19:23:09Z",
-          "index_value": "101.48",
+          "index_value": "101.45",
           "drawdown_pct": "-0.04"
         },
         {
           "date_utc": "2026-12-27T19:28:09Z",
-          "index_value": "101.52",
+          "index_value": "101.49",
           "drawdown_pct": "0"
         },
         {
           "date_utc": "2026-12-27T19:33:09Z",
-          "index_value": "101.55",
+          "index_value": "101.51",
           "drawdown_pct": "0"
         },
         {
           "date_utc": "2026-12-27T19:38:09Z",
-          "index_value": "101.44",
+          "index_value": "101.40",
           "drawdown_pct": "-0.11"
         },
         {
           "date_utc": "2026-12-27T19:43:09Z",
-          "index_value": "101.42",
-          "drawdown_pct": "-0.13"
+          "index_value": "101.39",
+          "drawdown_pct": "-0.12"
         },
         {
           "date_utc": "2026-12-27T19:48:09Z",
-          "index_value": "101.45",
-          "drawdown_pct": "-0.10"
+          "index_value": "101.42",
+          "drawdown_pct": "-0.09"
         },
         {
           "date_utc": "2026-12-27T19:53:09Z",
-          "index_value": "101.46",
+          "index_value": "101.42",
           "drawdown_pct": "-0.09"
         },
         {
           "date_utc": "2026-12-27T19:58:09Z",
-          "index_value": "101.43",
+          "index_value": "101.39",
           "drawdown_pct": "-0.12"
+        },
+        {
+          "date_utc": "2026-12-27T20:03:09Z",
+          "index_value": "101.24",
+          "drawdown_pct": "-0.27"
+        },
+        {
+          "date_utc": "2026-12-27T20:08:09Z",
+          "index_value": "101.26",
+          "drawdown_pct": "-0.25"
+        },
+        {
+          "date_utc": "2026-12-27T20:13:09Z",
+          "index_value": "101.25",
+          "drawdown_pct": "-0.26"
         }
       ]
     },
     {
       "sleeve": "binance_spot_hold",
       "label_ko": "Binance 현물 장기",
-      "cumulative_return_pct": "1.84",
-      "current_drawdown_pct": "-0.10",
-      "max_drawdown_pct": "-1.37",
-      "weight_pct": "9.69",
+      "cumulative_return_pct": "1.54",
+      "current_drawdown_pct": "-0.35",
+      "max_drawdown_pct": "-1.38",
+      "weight_pct": "9.67",
       "curve": [
         {
-          "date_utc": "2026-12-27T04:57:17Z",
+          "date_utc": "2026-12-27T05:12:17Z",
           "index_value": "100",
           "drawdown_pct": "0"
         },
         {
-          "date_utc": "2026-12-27T05:02:17Z",
+          "date_utc": "2026-12-27T05:17:17Z",
+          "index_value": "99.96",
+          "drawdown_pct": "-0.04"
+        },
+        {
+          "date_utc": "2026-12-27T05:22:17Z",
+          "index_value": "99.97",
+          "drawdown_pct": "-0.03"
+        },
+        {
+          "date_utc": "2026-12-27T05:27:17Z",
+          "index_value": "99.99",
+          "drawdown_pct": "-0.01"
+        },
+        {
+          "date_utc": "2026-12-27T05:32:17Z",
           "index_value": "100.07",
           "drawdown_pct": "0"
         },
         {
-          "date_utc": "2026-12-27T05:07:17Z",
-          "index_value": "100.04",
-          "drawdown_pct": "-0.03"
-        },
-        {
-          "date_utc": "2026-12-27T05:12:17Z",
-          "index_value": "100.05",
-          "drawdown_pct": "-0.02"
-        },
-        {
-          "date_utc": "2026-12-27T05:17:17Z",
-          "index_value": "100.01",
-          "drawdown_pct": "-0.06"
-        },
-        {
-          "date_utc": "2026-12-27T05:22:17Z",
-          "index_value": "100.02",
-          "drawdown_pct": "-0.05"
-        },
-        {
-          "date_utc": "2026-12-27T05:27:17Z",
-          "index_value": "100.03",
-          "drawdown_pct": "-0.04"
-        },
-        {
-          "date_utc": "2026-12-27T05:32:17Z",
-          "index_value": "100.12",
+          "date_utc": "2026-12-27T05:37:17Z",
+          "index_value": "100.07",
           "drawdown_pct": "0"
         },
         {
-          "date_utc": "2026-12-27T05:37:17Z",
-          "index_value": "100.11",
-          "drawdown_pct": "-0.01"
-        },
-        {
           "date_utc": "2026-12-27T05:42:17Z",
-          "index_value": "100.17",
+          "index_value": "100.12",
           "drawdown_pct": "0"
         },
         {
           "date_utc": "2026-12-27T05:47:17Z",
-          "index_value": "100.11",
+          "index_value": "100.06",
           "drawdown_pct": "-0.06"
         },
         {
           "date_utc": "2026-12-27T05:52:17Z",
-          "index_value": "100.08",
-          "drawdown_pct": "-0.09"
-        },
-        {
-          "date_utc": "2026-12-27T05:57:17Z",
-          "index_value": "100.09",
+          "index_value": "100.04",
           "drawdown_pct": "-0.08"
         },
         {
+          "date_utc": "2026-12-27T05:57:17Z",
+          "index_value": "100.05",
+          "drawdown_pct": "-0.07"
+        },
+        {
           "date_utc": "2026-12-27T06:02:17Z",
-          "index_value": "100.10",
+          "index_value": "100.05",
           "drawdown_pct": "-0.07"
         },
         {
           "date_utc": "2026-12-27T06:07:17Z",
-          "index_value": "100.10",
-          "drawdown_pct": "-0.07"
+          "index_value": "100.06",
+          "drawdown_pct": "-0.06"
         },
         {
           "date_utc": "2026-12-27T06:12:17Z",
-          "index_value": "100.00",
+          "index_value": "99.95",
           "drawdown_pct": "-0.17"
         },
         {
           "date_utc": "2026-12-27T06:17:17Z",
-          "index_value": "100.12",
-          "drawdown_pct": "-0.05"
-        },
-        {
-          "date_utc": "2026-12-27T06:22:17Z",
-          "index_value": "100.04",
-          "drawdown_pct": "-0.13"
-        },
-        {
-          "date_utc": "2026-12-27T06:27:17Z",
-          "index_value": "100.13",
+          "index_value": "100.08",
           "drawdown_pct": "-0.04"
         },
         {
+          "date_utc": "2026-12-27T06:22:17Z",
+          "index_value": "100.00",
+          "drawdown_pct": "-0.12"
+        },
+        {
+          "date_utc": "2026-12-27T06:27:17Z",
+          "index_value": "100.09",
+          "drawdown_pct": "-0.03"
+        },
+        {
           "date_utc": "2026-12-27T06:32:17Z",
-          "index_value": "100.15",
-          "drawdown_pct": "-0.02"
+          "index_value": "100.11",
+          "drawdown_pct": "-0.01"
         },
         {
           "date_utc": "2026-12-27T06:37:17Z",
-          "index_value": "100.29",
+          "index_value": "100.24",
           "drawdown_pct": "0"
         },
         {
           "date_utc": "2026-12-27T06:42:17Z",
-          "index_value": "100.26",
-          "drawdown_pct": "-0.03"
+          "index_value": "100.22",
+          "drawdown_pct": "-0.02"
         },
         {
           "date_utc": "2026-12-27T06:47:17Z",
-          "index_value": "100.29",
+          "index_value": "100.24",
           "drawdown_pct": "0"
         },
         {
           "date_utc": "2026-12-27T06:52:17Z",
-          "index_value": "100.29",
+          "index_value": "100.24",
           "drawdown_pct": "0"
         },
         {
           "date_utc": "2026-12-27T06:57:17Z",
-          "index_value": "100.26",
+          "index_value": "100.21",
           "drawdown_pct": "-0.03"
         },
         {
           "date_utc": "2026-12-27T07:02:17Z",
-          "index_value": "100.44",
+          "index_value": "100.39",
           "drawdown_pct": "0"
         },
         {
           "date_utc": "2026-12-27T07:07:17Z",
-          "index_value": "100.49",
+          "index_value": "100.44",
           "drawdown_pct": "0"
         },
         {
           "date_utc": "2026-12-27T07:12:17Z",
-          "index_value": "100.46",
+          "index_value": "100.41",
           "drawdown_pct": "-0.03"
         },
         {
           "date_utc": "2026-12-27T07:17:17Z",
-          "index_value": "100.53",
+          "index_value": "100.48",
           "drawdown_pct": "0"
         },
         {
           "date_utc": "2026-12-27T07:22:17Z",
-          "index_value": "100.56",
+          "index_value": "100.52",
           "drawdown_pct": "0"
         },
         {
           "date_utc": "2026-12-27T07:27:17Z",
-          "index_value": "100.58",
+          "index_value": "100.53",
           "drawdown_pct": "0"
         },
         {
           "date_utc": "2026-12-27T07:32:17Z",
-          "index_value": "100.55",
-          "drawdown_pct": "-0.03"
+          "index_value": "100.51",
+          "drawdown_pct": "-0.02"
         },
         {
           "date_utc": "2026-12-27T07:37:17Z",
-          "index_value": "100.78",
+          "index_value": "100.73",
           "drawdown_pct": "0"
         },
         {
           "date_utc": "2026-12-27T07:42:17Z",
-          "index_value": "100.85",
+          "index_value": "100.81",
           "drawdown_pct": "0"
         },
         {
           "date_utc": "2026-12-27T07:47:17Z",
-          "index_value": "100.75",
-          "drawdown_pct": "-0.10"
-        },
-        {
-          "date_utc": "2026-12-27T07:52:17Z",
           "index_value": "100.70",
-          "drawdown_pct": "-0.15"
-        },
-        {
-          "date_utc": "2026-12-27T07:57:17Z",
-          "index_value": "100.78",
-          "drawdown_pct": "-0.07"
-        },
-        {
-          "date_utc": "2026-12-27T08:02:17Z",
-          "index_value": "100.74",
           "drawdown_pct": "-0.11"
         },
         {
-          "date_utc": "2026-12-27T08:07:17Z",
+          "date_utc": "2026-12-27T07:52:17Z",
+          "index_value": "100.65",
+          "drawdown_pct": "-0.16"
+        },
+        {
+          "date_utc": "2026-12-27T07:57:17Z",
+          "index_value": "100.73",
+          "drawdown_pct": "-0.08"
+        },
+        {
+          "date_utc": "2026-12-27T08:02:17Z",
           "index_value": "100.69",
+          "drawdown_pct": "-0.12"
+        },
+        {
+          "date_utc": "2026-12-27T08:07:17Z",
+          "index_value": "100.65",
           "drawdown_pct": "-0.16"
         },
         {
           "date_utc": "2026-12-27T08:12:17Z",
-          "index_value": "100.78",
-          "drawdown_pct": "-0.07"
+          "index_value": "100.73",
+          "drawdown_pct": "-0.08"
         },
         {
           "date_utc": "2026-12-27T08:17:17Z",
-          "index_value": "100.80",
+          "index_value": "100.76",
           "drawdown_pct": "-0.05"
         },
         {
           "date_utc": "2026-12-27T08:22:17Z",
-          "index_value": "100.90",
+          "index_value": "100.86",
           "drawdown_pct": "0"
         },
         {
           "date_utc": "2026-12-27T08:27:17Z",
-          "index_value": "101.11",
+          "index_value": "101.07",
           "drawdown_pct": "0"
         },
         {
           "date_utc": "2026-12-27T08:32:17Z",
-          "index_value": "101.05",
-          "drawdown_pct": "-0.06"
+          "index_value": "101.00",
+          "drawdown_pct": "-0.07"
         },
         {
           "date_utc": "2026-12-27T08:37:17Z",
-          "index_value": "100.99",
-          "drawdown_pct": "-0.12"
+          "index_value": "100.94",
+          "drawdown_pct": "-0.13"
         },
         {
           "date_utc": "2026-12-27T08:42:17Z",
-          "index_value": "101.13",
+          "index_value": "101.09",
           "drawdown_pct": "0"
         },
         {
           "date_utc": "2026-12-27T08:47:17Z",
-          "index_value": "101.15",
+          "index_value": "101.11",
           "drawdown_pct": "0"
         },
         {
           "date_utc": "2026-12-27T08:52:17Z",
-          "index_value": "101.20",
+          "index_value": "101.16",
           "drawdown_pct": "0"
         },
         {
           "date_utc": "2026-12-27T08:57:17Z",
-          "index_value": "101.19",
-          "drawdown_pct": "-0.01"
+          "index_value": "101.14",
+          "drawdown_pct": "-0.02"
         },
         {
           "date_utc": "2026-12-27T09:02:17Z",
-          "index_value": "101.04",
-          "drawdown_pct": "-0.16"
+          "index_value": "100.99",
+          "drawdown_pct": "-0.17"
         },
         {
           "date_utc": "2026-12-27T09:12:15Z",
-          "index_value": "101.03",
+          "index_value": "100.99",
           "drawdown_pct": "-0.17"
         },
         {
           "date_utc": "2026-12-27T09:17:15Z",
-          "index_value": "101.12",
+          "index_value": "101.08",
           "drawdown_pct": "-0.08"
         },
         {
           "date_utc": "2026-12-27T09:22:15Z",
-          "index_value": "101.17",
+          "index_value": "101.13",
           "drawdown_pct": "-0.03"
         },
         {
           "date_utc": "2026-12-27T09:27:15Z",
-          "index_value": "101.18",
+          "index_value": "101.14",
           "drawdown_pct": "-0.02"
         },
         {
           "date_utc": "2026-12-27T09:32:15Z",
-          "index_value": "101.08",
+          "index_value": "101.04",
           "drawdown_pct": "-0.12"
         },
         {
           "date_utc": "2026-12-27T09:37:15Z",
-          "index_value": "100.95",
-          "drawdown_pct": "-0.25"
+          "index_value": "100.90",
+          "drawdown_pct": "-0.26"
         },
         {
           "date_utc": "2026-12-27T09:42:15Z",
-          "index_value": "101.04",
+          "index_value": "101.00",
           "drawdown_pct": "-0.16"
         },
         {
           "date_utc": "2026-12-27T09:47:15Z",
-          "index_value": "101.11",
+          "index_value": "101.07",
           "drawdown_pct": "-0.09"
         },
         {
           "date_utc": "2026-12-27T09:52:15Z",
-          "index_value": "100.95",
-          "drawdown_pct": "-0.25"
+          "index_value": "100.90",
+          "drawdown_pct": "-0.26"
         },
         {
           "date_utc": "2026-12-27T09:57:15Z",
-          "index_value": "100.90",
-          "drawdown_pct": "-0.30"
+          "index_value": "100.85",
+          "drawdown_pct": "-0.31"
         },
         {
           "date_utc": "2026-12-27T10:02:15Z",
-          "index_value": "100.91",
+          "index_value": "100.87",
           "drawdown_pct": "-0.29"
         },
         {
           "date_utc": "2026-12-27T10:07:15Z",
-          "index_value": "100.70",
+          "index_value": "100.66",
           "drawdown_pct": "-0.49"
         },
         {
           "date_utc": "2026-12-27T10:12:15Z",
-          "index_value": "100.75",
+          "index_value": "100.71",
           "drawdown_pct": "-0.44"
         },
         {
           "date_utc": "2026-12-27T10:17:15Z",
-          "index_value": "100.98",
-          "drawdown_pct": "-0.22"
-        },
-        {
-          "date_utc": "2026-12-27T10:22:35Z",
-          "index_value": "100.97",
+          "index_value": "100.93",
           "drawdown_pct": "-0.23"
         },
         {
+          "date_utc": "2026-12-27T10:22:35Z",
+          "index_value": "100.92",
+          "drawdown_pct": "-0.24"
+        },
+        {
           "date_utc": "2026-12-27T10:27:35Z",
-          "index_value": "101.03",
+          "index_value": "100.99",
           "drawdown_pct": "-0.17"
         },
         {
           "date_utc": "2026-12-27T10:32:35Z",
-          "index_value": "101.05",
+          "index_value": "101.01",
           "drawdown_pct": "-0.15"
         },
         {
           "date_utc": "2026-12-27T10:37:35Z",
-          "index_value": "101.03",
-          "drawdown_pct": "-0.17"
+          "index_value": "100.98",
+          "drawdown_pct": "-0.18"
         },
         {
           "date_utc": "2026-12-27T10:42:35Z",
-          "index_value": "100.94",
+          "index_value": "100.90",
           "drawdown_pct": "-0.26"
         },
         {
           "date_utc": "2026-12-27T10:47:35Z",
-          "index_value": "100.88",
-          "drawdown_pct": "-0.32"
+          "index_value": "100.83",
+          "drawdown_pct": "-0.33"
         },
         {
           "date_utc": "2026-12-27T10:52:35Z",
-          "index_value": "100.96",
+          "index_value": "100.92",
           "drawdown_pct": "-0.24"
         },
         {
           "date_utc": "2026-12-27T10:57:35Z",
-          "index_value": "101.01",
+          "index_value": "100.97",
           "drawdown_pct": "-0.19"
         },
         {
           "date_utc": "2026-12-27T11:02:35Z",
-          "index_value": "101.02",
+          "index_value": "100.98",
           "drawdown_pct": "-0.18"
         },
         {
           "date_utc": "2026-12-27T11:07:35Z",
-          "index_value": "101.15",
-          "drawdown_pct": "-0.05"
+          "index_value": "101.10",
+          "drawdown_pct": "-0.06"
         },
         {
           "date_utc": "2026-12-27T11:12:35Z",
-          "index_value": "100.98",
-          "drawdown_pct": "-0.22"
+          "index_value": "100.93",
+          "drawdown_pct": "-0.23"
         },
         {
           "date_utc": "2026-12-27T11:17:35Z",
-          "index_value": "101.03",
+          "index_value": "100.99",
           "drawdown_pct": "-0.17"
         },
         {
           "date_utc": "2026-12-27T11:22:35Z",
-          "index_value": "100.96",
-          "drawdown_pct": "-0.24"
-        },
-        {
-          "date_utc": "2026-12-27T11:27:35Z",
-          "index_value": "100.92",
-          "drawdown_pct": "-0.28"
-        },
-        {
-          "date_utc": "2026-12-27T11:32:35Z",
-          "index_value": "100.95",
+          "index_value": "100.91",
           "drawdown_pct": "-0.25"
         },
         {
+          "date_utc": "2026-12-27T11:27:35Z",
+          "index_value": "100.87",
+          "drawdown_pct": "-0.29"
+        },
+        {
+          "date_utc": "2026-12-27T11:32:35Z",
+          "index_value": "100.90",
+          "drawdown_pct": "-0.26"
+        },
+        {
           "date_utc": "2026-12-27T11:37:35Z",
-          "index_value": "100.92",
+          "index_value": "100.88",
           "drawdown_pct": "-0.28"
         },
         {
           "date_utc": "2026-12-27T11:42:35Z",
-          "index_value": "101.00",
-          "drawdown_pct": "-0.20"
+          "index_value": "100.95",
+          "drawdown_pct": "-0.21"
         },
         {
           "date_utc": "2026-12-27T11:47:35Z",
-          "index_value": "101.15",
-          "drawdown_pct": "-0.05"
+          "index_value": "101.10",
+          "drawdown_pct": "-0.06"
         },
         {
           "date_utc": "2026-12-27T11:52:35Z",
-          "index_value": "101.29",
+          "index_value": "101.24",
           "drawdown_pct": "0"
         },
         {
           "date_utc": "2026-12-27T11:57:35Z",
-          "index_value": "101.50",
+          "index_value": "101.46",
           "drawdown_pct": "0"
         },
         {
           "date_utc": "2026-12-27T12:02:35Z",
-          "index_value": "101.39",
-          "drawdown_pct": "-0.11"
+          "index_value": "101.34",
+          "drawdown_pct": "-0.12"
         },
         {
           "date_utc": "2026-12-27T12:07:35Z",
-          "index_value": "101.26",
-          "drawdown_pct": "-0.24"
+          "index_value": "101.21",
+          "drawdown_pct": "-0.25"
         },
         {
           "date_utc": "2026-12-27T12:12:35Z",
-          "index_value": "101.36",
-          "drawdown_pct": "-0.14"
+          "index_value": "101.31",
+          "drawdown_pct": "-0.15"
         },
         {
           "date_utc": "2026-12-27T12:17:35Z",
-          "index_value": "101.18",
-          "drawdown_pct": "-0.32"
+          "index_value": "101.13",
+          "drawdown_pct": "-0.33"
         },
         {
           "date_utc": "2026-12-27T12:22:35Z",
-          "index_value": "100.98",
+          "index_value": "100.94",
           "drawdown_pct": "-0.51"
         },
         {
           "date_utc": "2026-12-27T12:27:35Z",
-          "index_value": "100.92",
-          "drawdown_pct": "-0.57"
+          "index_value": "100.87",
+          "drawdown_pct": "-0.58"
         },
         {
           "date_utc": "2026-12-27T12:32:35Z",
-          "index_value": "100.85",
-          "drawdown_pct": "-0.64"
+          "index_value": "100.80",
+          "drawdown_pct": "-0.65"
         },
         {
           "date_utc": "2026-12-27T12:37:35Z",
-          "index_value": "100.97",
-          "drawdown_pct": "-0.52"
+          "index_value": "100.92",
+          "drawdown_pct": "-0.53"
         },
         {
           "date_utc": "2026-12-27T12:42:35Z",
-          "index_value": "101.00",
-          "drawdown_pct": "-0.49"
+          "index_value": "100.95",
+          "drawdown_pct": "-0.50"
         },
         {
           "date_utc": "2026-12-27T12:47:35Z",
-          "index_value": "101.04",
+          "index_value": "101.00",
           "drawdown_pct": "-0.45"
         },
         {
           "date_utc": "2026-12-27T12:52:35Z",
-          "index_value": "101.07",
-          "drawdown_pct": "-0.42"
+          "index_value": "101.02",
+          "drawdown_pct": "-0.43"
         },
         {
           "date_utc": "2026-12-27T12:57:35Z",
-          "index_value": "100.99",
-          "drawdown_pct": "-0.50"
+          "index_value": "100.94",
+          "drawdown_pct": "-0.51"
         },
         {
           "date_utc": "2026-12-27T13:02:35Z",
-          "index_value": "101.03",
-          "drawdown_pct": "-0.46"
+          "index_value": "100.98",
+          "drawdown_pct": "-0.47"
         },
         {
           "date_utc": "2026-12-27T13:07:35Z",
-          "index_value": "101.08",
-          "drawdown_pct": "-0.41"
+          "index_value": "101.03",
+          "drawdown_pct": "-0.42"
         },
         {
           "date_utc": "2026-12-27T13:12:35Z",
-          "index_value": "101.08",
-          "drawdown_pct": "-0.41"
+          "index_value": "101.03",
+          "drawdown_pct": "-0.42"
         },
         {
           "date_utc": "2026-12-27T13:17:35Z",
-          "index_value": "101.13",
+          "index_value": "101.09",
           "drawdown_pct": "-0.36"
         },
         {
           "date_utc": "2026-12-27T13:22:35Z",
-          "index_value": "101.08",
+          "index_value": "101.04",
           "drawdown_pct": "-0.41"
         },
         {
           "date_utc": "2026-12-27T13:27:35Z",
-          "index_value": "101.12",
-          "drawdown_pct": "-0.37"
+          "index_value": "101.07",
+          "drawdown_pct": "-0.38"
         },
         {
           "date_utc": "2026-12-27T13:32:35Z",
-          "index_value": "100.99",
-          "drawdown_pct": "-0.50"
+          "index_value": "100.94",
+          "drawdown_pct": "-0.51"
         },
         {
           "date_utc": "2026-12-27T13:37:35Z",
-          "index_value": "100.11",
-          "drawdown_pct": "-1.37"
+          "index_value": "100.06",
+          "drawdown_pct": "-1.38"
         },
         {
           "date_utc": "2026-12-27T13:42:35Z",
-          "index_value": "100.26",
+          "index_value": "100.22",
           "drawdown_pct": "-1.22"
         },
         {
           "date_utc": "2026-12-27T13:47:35Z",
-          "index_value": "100.28",
-          "drawdown_pct": "-1.20"
+          "index_value": "100.23",
+          "drawdown_pct": "-1.21"
         },
         {
           "date_utc": "2026-12-27T13:52:35Z",
-          "index_value": "100.40",
-          "drawdown_pct": "-1.08"
+          "index_value": "100.35",
+          "drawdown_pct": "-1.09"
         },
         {
           "date_utc": "2026-12-27T13:57:35Z",
-          "index_value": "100.61",
+          "index_value": "100.57",
           "drawdown_pct": "-0.88"
         },
         {
           "date_utc": "2026-12-27T14:02:35Z",
-          "index_value": "100.66",
-          "drawdown_pct": "-0.83"
+          "index_value": "100.61",
+          "drawdown_pct": "-0.84"
         },
         {
           "date_utc": "2026-12-27T14:07:35Z",
-          "index_value": "100.77",
-          "drawdown_pct": "-0.72"
+          "index_value": "100.72",
+          "drawdown_pct": "-0.73"
         },
         {
           "date_utc": "2026-12-27T14:12:35Z",
-          "index_value": "101.03",
-          "drawdown_pct": "-0.46"
+          "index_value": "100.98",
+          "drawdown_pct": "-0.47"
         },
         {
           "date_utc": "2026-12-27T14:17:35Z",
-          "index_value": "100.91",
-          "drawdown_pct": "-0.58"
+          "index_value": "100.86",
+          "drawdown_pct": "-0.59"
         },
         {
           "date_utc": "2026-12-27T14:23:09Z",
-          "index_value": "100.90",
+          "index_value": "100.86",
           "drawdown_pct": "-0.59"
         },
         {
           "date_utc": "2026-12-27T14:28:09Z",
-          "index_value": "100.96",
-          "drawdown_pct": "-0.53"
+          "index_value": "100.91",
+          "drawdown_pct": "-0.54"
         },
         {
           "date_utc": "2026-12-27T14:33:09Z",
-          "index_value": "101.10",
+          "index_value": "101.06",
           "drawdown_pct": "-0.39"
         },
         {
           "date_utc": "2026-12-27T14:38:09Z",
-          "index_value": "101.19",
+          "index_value": "101.15",
           "drawdown_pct": "-0.31"
         },
         {
           "date_utc": "2026-12-27T14:43:07Z",
-          "index_value": "101.10",
+          "index_value": "101.06",
           "drawdown_pct": "-0.39"
         },
         {
           "date_utc": "2026-12-27T14:48:07Z",
-          "index_value": "101.24",
-          "drawdown_pct": "-0.26"
+          "index_value": "101.19",
+          "drawdown_pct": "-0.27"
         },
         {
           "date_utc": "2026-12-27T14:53:07Z",
-          "index_value": "101.26",
+          "index_value": "101.22",
           "drawdown_pct": "-0.24"
         },
         {
           "date_utc": "2026-12-27T14:58:07Z",
-          "index_value": "101.04",
-          "drawdown_pct": "-0.45"
+          "index_value": "100.99",
+          "drawdown_pct": "-0.46"
         },
         {
           "date_utc": "2026-12-27T15:03:07Z",
-          "index_value": "100.98",
-          "drawdown_pct": "-0.51"
-        },
-        {
-          "date_utc": "2026-12-27T15:08:07Z",
-          "index_value": "100.97",
+          "index_value": "100.93",
           "drawdown_pct": "-0.52"
         },
         {
+          "date_utc": "2026-12-27T15:08:07Z",
+          "index_value": "100.92",
+          "drawdown_pct": "-0.53"
+        },
+        {
           "date_utc": "2026-12-27T15:13:07Z",
-          "index_value": "100.95",
-          "drawdown_pct": "-0.54"
+          "index_value": "100.90",
+          "drawdown_pct": "-0.55"
         },
         {
           "date_utc": "2026-12-27T15:18:07Z",
-          "index_value": "101.02",
+          "index_value": "100.98",
           "drawdown_pct": "-0.47"
         },
         {
           "date_utc": "2026-12-27T15:23:07Z",
-          "index_value": "101.12",
-          "drawdown_pct": "-0.37"
+          "index_value": "101.07",
+          "drawdown_pct": "-0.38"
         },
         {
           "date_utc": "2026-12-27T15:28:07Z",
-          "index_value": "101.25",
+          "index_value": "101.21",
           "drawdown_pct": "-0.25"
         },
         {
           "date_utc": "2026-12-27T15:33:07Z",
-          "index_value": "101.24",
-          "drawdown_pct": "-0.26"
+          "index_value": "101.19",
+          "drawdown_pct": "-0.27"
         },
         {
           "date_utc": "2026-12-27T15:38:07Z",
-          "index_value": "101.20",
+          "index_value": "101.16",
           "drawdown_pct": "-0.30"
         },
         {
           "date_utc": "2026-12-27T15:43:07Z",
-          "index_value": "101.18",
-          "drawdown_pct": "-0.32"
+          "index_value": "101.13",
+          "drawdown_pct": "-0.33"
         },
         {
           "date_utc": "2026-12-27T15:48:07Z",
-          "index_value": "101.20",
-          "drawdown_pct": "-0.30"
+          "index_value": "101.15",
+          "drawdown_pct": "-0.31"
         },
         {
           "date_utc": "2026-12-27T15:53:07Z",
-          "index_value": "101.27",
-          "drawdown_pct": "-0.23"
+          "index_value": "101.22",
+          "drawdown_pct": "-0.24"
         },
         {
           "date_utc": "2026-12-27T15:58:07Z",
-          "index_value": "101.25",
-          "drawdown_pct": "-0.25"
+          "index_value": "101.20",
+          "drawdown_pct": "-0.26"
         },
         {
           "date_utc": "2026-12-27T16:03:09Z",
-          "index_value": "101.30",
+          "index_value": "101.26",
           "drawdown_pct": "-0.20"
         },
         {
           "date_utc": "2026-12-27T16:08:09Z",
-          "index_value": "101.30",
-          "drawdown_pct": "-0.20"
+          "index_value": "101.25",
+          "drawdown_pct": "-0.21"
         },
         {
           "date_utc": "2026-12-27T16:13:09Z",
-          "index_value": "101.43",
-          "drawdown_pct": "-0.07"
+          "index_value": "101.38",
+          "drawdown_pct": "-0.08"
         },
         {
           "date_utc": "2026-12-27T16:18:09Z",
-          "index_value": "101.36",
-          "drawdown_pct": "-0.14"
+          "index_value": "101.31",
+          "drawdown_pct": "-0.15"
         },
         {
           "date_utc": "2026-12-27T16:23:09Z",
-          "index_value": "101.27",
-          "drawdown_pct": "-0.23"
+          "index_value": "101.22",
+          "drawdown_pct": "-0.24"
         },
         {
           "date_utc": "2026-12-27T16:28:09Z",
-          "index_value": "101.12",
-          "drawdown_pct": "-0.37"
+          "index_value": "101.07",
+          "drawdown_pct": "-0.38"
         },
         {
           "date_utc": "2026-12-27T16:33:09Z",
-          "index_value": "101.15",
-          "drawdown_pct": "-0.34"
+          "index_value": "101.10",
+          "drawdown_pct": "-0.35"
         },
         {
           "date_utc": "2026-12-27T16:38:09Z",
-          "index_value": "101.16",
-          "drawdown_pct": "-0.33"
+          "index_value": "101.11",
+          "drawdown_pct": "-0.34"
         },
         {
           "date_utc": "2026-12-27T16:43:09Z",
-          "index_value": "101.13",
-          "drawdown_pct": "-0.36"
+          "index_value": "101.08",
+          "drawdown_pct": "-0.37"
         },
         {
           "date_utc": "2026-12-27T16:48:09Z",
-          "index_value": "101.15",
+          "index_value": "101.11",
           "drawdown_pct": "-0.34"
         },
         {
           "date_utc": "2026-12-27T16:53:09Z",
-          "index_value": "101.18",
-          "drawdown_pct": "-0.32"
-        },
-        {
-          "date_utc": "2026-12-27T16:58:09Z",
-          "index_value": "101.25",
-          "drawdown_pct": "-0.25"
-        },
-        {
-          "date_utc": "2026-12-27T17:03:09Z",
-          "index_value": "101.16",
+          "index_value": "101.13",
           "drawdown_pct": "-0.33"
         },
         {
+          "date_utc": "2026-12-27T16:58:09Z",
+          "index_value": "101.20",
+          "drawdown_pct": "-0.26"
+        },
+        {
+          "date_utc": "2026-12-27T17:03:09Z",
+          "index_value": "101.12",
+          "drawdown_pct": "-0.34"
+        },
+        {
           "date_utc": "2026-12-27T17:08:09Z",
-          "index_value": "101.23",
-          "drawdown_pct": "-0.27"
+          "index_value": "101.18",
+          "drawdown_pct": "-0.28"
         },
         {
           "date_utc": "2026-12-27T17:13:09Z",
-          "index_value": "101.11",
+          "index_value": "101.07",
           "drawdown_pct": "-0.38"
         },
         {
           "date_utc": "2026-12-27T17:18:09Z",
-          "index_value": "101.15",
-          "drawdown_pct": "-0.34"
+          "index_value": "101.10",
+          "drawdown_pct": "-0.35"
         },
         {
           "date_utc": "2026-12-27T17:23:09Z",
-          "index_value": "101.16",
-          "drawdown_pct": "-0.33"
+          "index_value": "101.11",
+          "drawdown_pct": "-0.34"
         },
         {
           "date_utc": "2026-12-27T17:28:09Z",
-          "index_value": "101.21",
+          "index_value": "101.17",
           "drawdown_pct": "-0.29"
         },
         {
           "date_utc": "2026-12-27T17:33:09Z",
-          "index_value": "101.19",
+          "index_value": "101.15",
           "drawdown_pct": "-0.31"
         },
         {
           "date_utc": "2026-12-27T17:38:09Z",
-          "index_value": "101.17",
-          "drawdown_pct": "-0.33"
+          "index_value": "101.12",
+          "drawdown_pct": "-0.34"
         },
         {
           "date_utc": "2026-12-27T17:43:09Z",
-          "index_value": "101.25",
+          "index_value": "101.21",
           "drawdown_pct": "-0.25"
         },
         {
           "date_utc": "2026-12-27T17:48:09Z",
-          "index_value": "101.25",
+          "index_value": "101.21",
           "drawdown_pct": "-0.25"
         },
         {
           "date_utc": "2026-12-27T17:53:09Z",
-          "index_value": "101.37",
+          "index_value": "101.33",
           "drawdown_pct": "-0.13"
         },
         {
           "date_utc": "2026-12-27T17:58:09Z",
-          "index_value": "101.41",
-          "drawdown_pct": "-0.09"
+          "index_value": "101.36",
+          "drawdown_pct": "-0.10"
         },
         {
           "date_utc": "2026-12-27T18:03:09Z",
-          "index_value": "101.82",
+          "index_value": "101.77",
           "drawdown_pct": "0"
         },
         {
           "date_utc": "2026-12-27T18:08:09Z",
-          "index_value": "101.75",
+          "index_value": "101.70",
           "drawdown_pct": "-0.07"
         },
         {
           "date_utc": "2026-12-27T18:13:09Z",
-          "index_value": "101.88",
+          "index_value": "101.83",
           "drawdown_pct": "0"
         },
         {
           "date_utc": "2026-12-27T18:18:09Z",
-          "index_value": "101.94",
+          "index_value": "101.90",
           "drawdown_pct": "0"
         },
         {
           "date_utc": "2026-12-27T18:23:09Z",
-          "index_value": "101.89",
+          "index_value": "101.85",
           "drawdown_pct": "-0.05"
         },
         {
           "date_utc": "2026-12-27T18:28:09Z",
-          "index_value": "101.79",
-          "drawdown_pct": "-0.15"
+          "index_value": "101.74",
+          "drawdown_pct": "-0.16"
         },
         {
           "date_utc": "2026-12-27T18:33:09Z",
-          "index_value": "101.79",
-          "drawdown_pct": "-0.15"
+          "index_value": "101.74",
+          "drawdown_pct": "-0.16"
         },
         {
           "date_utc": "2026-12-27T18:38:09Z",
-          "index_value": "101.68",
+          "index_value": "101.64",
           "drawdown_pct": "-0.26"
         },
         {
           "date_utc": "2026-12-27T18:43:09Z",
-          "index_value": "101.70",
+          "index_value": "101.66",
           "drawdown_pct": "-0.24"
         },
         {
           "date_utc": "2026-12-27T18:48:09Z",
-          "index_value": "101.70",
+          "index_value": "101.66",
           "drawdown_pct": "-0.24"
         },
         {
           "date_utc": "2026-12-27T18:53:09Z",
-          "index_value": "101.78",
+          "index_value": "101.74",
           "drawdown_pct": "-0.16"
         },
         {
           "date_utc": "2026-12-27T18:58:09Z",
-          "index_value": "101.79",
-          "drawdown_pct": "-0.15"
-        },
-        {
-          "date_utc": "2026-12-27T19:03:09Z",
-          "index_value": "101.78",
+          "index_value": "101.74",
           "drawdown_pct": "-0.16"
         },
         {
+          "date_utc": "2026-12-27T19:03:09Z",
+          "index_value": "101.73",
+          "drawdown_pct": "-0.17"
+        },
+        {
           "date_utc": "2026-12-27T19:08:09Z",
-          "index_value": "101.82",
-          "drawdown_pct": "-0.12"
+          "index_value": "101.77",
+          "drawdown_pct": "-0.13"
         },
         {
           "date_utc": "2026-12-27T19:13:09Z",
-          "index_value": "101.76",
+          "index_value": "101.72",
           "drawdown_pct": "-0.18"
         },
         {
           "date_utc": "2026-12-27T19:18:09Z",
-          "index_value": "101.71",
-          "drawdown_pct": "-0.23"
+          "index_value": "101.66",
+          "drawdown_pct": "-0.24"
         },
         {
           "date_utc": "2026-12-27T19:23:09Z",
-          "index_value": "101.86",
+          "index_value": "101.82",
           "drawdown_pct": "-0.08"
         },
         {
           "date_utc": "2026-12-27T19:28:09Z",
-          "index_value": "101.92",
-          "drawdown_pct": "-0.02"
+          "index_value": "101.87",
+          "drawdown_pct": "-0.03"
         },
         {
           "date_utc": "2026-12-27T19:33:09Z",
-          "index_value": "101.94",
+          "index_value": "101.90",
           "drawdown_pct": "0"
         },
         {
           "date_utc": "2026-12-27T19:38:09Z",
-          "index_value": "101.80",
-          "drawdown_pct": "-0.14"
-        },
-        {
-          "date_utc": "2026-12-27T19:43:09Z",
-          "index_value": "101.79",
+          "index_value": "101.75",
           "drawdown_pct": "-0.15"
         },
         {
+          "date_utc": "2026-12-27T19:43:09Z",
+          "index_value": "101.74",
+          "drawdown_pct": "-0.16"
+        },
+        {
           "date_utc": "2026-12-27T19:48:09Z",
-          "index_value": "101.84",
+          "index_value": "101.80",
           "drawdown_pct": "-0.10"
         },
         {
           "date_utc": "2026-12-27T19:53:09Z",
-          "index_value": "101.85",
+          "index_value": "101.81",
           "drawdown_pct": "-0.09"
         },
         {
           "date_utc": "2026-12-27T19:58:09Z",
-          "index_value": "101.84",
-          "drawdown_pct": "-0.10"
+          "index_value": "101.79",
+          "drawdown_pct": "-0.11"
+        },
+        {
+          "date_utc": "2026-12-27T20:03:09Z",
+          "index_value": "101.54",
+          "drawdown_pct": "-0.35"
+        },
+        {
+          "date_utc": "2026-12-27T20:08:09Z",
+          "index_value": "101.56",
+          "drawdown_pct": "-0.33"
+        },
+        {
+          "date_utc": "2026-12-27T20:13:09Z",
+          "index_value": "101.54",
+          "drawdown_pct": "-0.35"
         }
       ]
     }
@@ -3646,44 +3646,44 @@
     {
       "category": "kis_allocation",
       "label_ko": "KIS 자산배분",
-      "weight_pct": "64.26"
+      "weight_pct": "64.30"
     },
     {
       "category": "binance_futures",
       "label_ko": "Binance 선물",
-      "weight_pct": "26.04"
+      "weight_pct": "26.02"
     },
     {
       "category": "binance_spot_hold",
       "label_ko": "Binance 현물 장기",
-      "weight_pct": "9.69"
+      "weight_pct": "9.67"
     }
   ],
   "asset_class_allocation": [
     {
       "category": "cash",
       "label_ko": "현금",
-      "weight_pct": "42.18"
+      "weight_pct": "42.21"
     },
     {
       "category": "equity",
       "label_ko": "개별주식",
-      "weight_pct": "33.14"
+      "weight_pct": "33.16"
     },
     {
       "category": "crypto_perp",
       "label_ko": "크립토 선물",
-      "weight_pct": "16.41"
+      "weight_pct": "16.38"
     },
     {
       "category": "crypto_spot",
       "label_ko": "크립토 현물",
-      "weight_pct": "8.27"
+      "weight_pct": "8.25"
     }
   ],
   "risk_metrics": {
-    "portfolio_drawdown_pct": "-0.04",
-    "max_drawdown_pct": "-1.91",
+    "portfolio_drawdown_pct": "-0.11",
+    "max_drawdown_pct": "-1.90",
     "decision_hit_rate_pct": "58.82",
     "evaluated_decisions": 51,
     "avg_decision_return_pct": "-0.04",
