@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-30T08:22:24.190056Z",
+  "generated_at_utc": "2026-12-30T21:59:48.519398Z",
   "mode_label": "LIVE",
   "headline_return_pct": "0.90",
   "combined_curve": [
@@ -3674,12 +3674,20 @@
   "risk_metrics": {
     "portfolio_drawdown_pct": "0",
     "max_drawdown_pct": "-0.53",
-    "decision_hit_rate_pct": "43.21",
-    "evaluated_decisions": 81,
-    "avg_decision_return_pct": "-0.51",
+    "decision_hit_rate_pct": "42.17",
+    "evaluated_decisions": 83,
+    "avg_decision_return_pct": "-0.55",
     "active_sleeves": 3
   },
   "journal": [
+    {
+      "id": "dec-binance_",
+      "date_utc": "2026-12-30",
+      "role_label_ko": "Binance 데스크",
+      "sleeve": "binance_futures",
+      "status": "accepted",
+      "summary": "【바이낸스 선물 데스크 최종 판단 — 2026-12-30 21:57 UTC (연말 마지막 거래일)】 ■ 포트폴리오 현황 선물 총자본: [금액비공개] USDT | 가용 현금: [금액비공개] (100%) | 오픈 포지션: 없음 | 킬스위치: 전 슬리브 OFF ✅ ■ 채점 캘리브레이션 현황 (최신 조회) - 68건 / 적중률 42.65% / 평균 수익률 -0.5095% - T+1d: 44.62%(n=65) / T+7d: 0.00%(n=3) - 연속 실현손실 4건 →…"
+    },
     {
       "id": "dec-binance_",
       "date_utc": "2026-12-29",
@@ -3767,17 +3775,20 @@
       "sleeve": "binance_futures",
       "status": "accepted",
       "summary": "【바이낸스 선물 데스크 판단 — 2026-12-29 00:22 UTC (연말 저유동성 · 급락 후 중립 회복 국면)】 ■ 포트폴리오 현황 선물 총자본: [금액비공개] USDT | 가용 현금: [금액비공개] (100%) | 오픈 포지션: 없음 | 킬스위치: 전 슬리브 OFF ✅ ■ ⚠️ SOLUSDT 집행 오류 첫 발생 (신규 주요 발견사항) 2026-12-28 23:30:58 UTC — SOLUSDT 조건부 트리거([금액비공개]) 발동 → rejected (1…"
-    },
-    {
-      "id": "dec-kis_desk",
-      "date_utc": "2026-12-29",
-      "role_label_ko": "KIS 데스크",
-      "sleeve": "kis_allocation",
-      "status": "hold",
-      "summary": "■ 2026-12-29 KIS 데스크 정기 검토 (00:06 UTC, 연말 최종 거래일 전야) — 현상 유지 (HOLD) 【판단 ①: KIS Guard HTTP 500 에러 연속 발생 — 집행 불가 환경】 00:07:09, 00:05:52, 00:02:30 UTC 등 연속 HTTP 500 에러 발생 중. 주문 집행 시 미확인 체결 위험 존재. global_halted: false, kis_allocation: false(킬스위치 정상)이나 guard 에러가 실…"
     }
   ],
   "scorecard": [
+    {
+      "decision_id": "dec-binance_",
+      "date_utc": "2026-12-30",
+      "role_label_ko": "Binance 데스크",
+      "sleeve": "binance_futures",
+      "summary": "【바이낸스 선물 데스크 최종 판단 — 2026-12-30 21:57 UTC (연말 마지막 거래일)】 ■ 포트폴리오 현황 선물 총자본: [금액비공개] USDT | 가용 현금: [금액비공개] (100%) | 오픈 포지션: 없음 | 킬스위치: 전 슬리브 OFF ✅ ■ 채점 캘리브레이션 현황 (최신 조회) - 68건 / 적중률 42.65% / 평균 수익률 -0.5095% - T+1d: 44.62%(n=65) / T+7d: 0.00%(n=3) - 연속 실현손실 4건 →…",
+      "horizon_1d_pct": null,
+      "horizon_7d_pct": null,
+      "horizon_30d_pct": null,
+      "latest_hit": null
+    },
     {
       "decision_id": "dec-binance_",
       "date_utc": "2026-12-29",
@@ -3931,17 +3942,6 @@
       "horizon_7d_pct": null,
       "horizon_30d_pct": null,
       "latest_hit": null
-    },
-    {
-      "decision_id": "dec-binance_",
-      "date_utc": "2026-12-28",
-      "role_label_ko": "Binance 데스크",
-      "sleeve": "binance_futures",
-      "summary": "【바이낸스 선물 데스크 판단 — 2026-12-28 18:22 UTC (연말 저유동성 · 광범위 약세 국면 지속)】 ■ 포트폴리오 현황 선물 총자본: [금액비공개] USDT | 가용 현금: [금액비공개] (100%) | 오픈 포지션: 없음 | 킬스위치: 전 슬리브 OFF ✅ | 파이프라인 정상 ■ 1h 라이브 스냅샷 종합 (18:22 UTC) ▶ BTCUSDT: [금액비공개] (-3.45% 24h) | 1h neutral | RSI 44.34 | SMA20 […",
-      "horizon_1d_pct": null,
-      "horizon_7d_pct": null,
-      "horizon_30d_pct": null,
-      "latest_hit": null
     }
   ],
   "sleeve_hit_rates": [
@@ -3955,9 +3955,9 @@
     {
       "sleeve": "binance_futures",
       "label_ko": "Binance 선물",
-      "evaluated": 68,
-      "hit_rate_pct": "42.65",
-      "avg_return_pct": "-0.51"
+      "evaluated": 70,
+      "hit_rate_pct": "41.43",
+      "avg_return_pct": "-0.56"
     },
     {
       "sleeve": "binance_spot_hold",
